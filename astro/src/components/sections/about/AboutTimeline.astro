@@ -1,0 +1,69 @@
+---
+/**
+ * About "Timeline": a folder (tab shape 211px + card body) with an H3 and a 5-column
+ * event grid (3 on Tablet, 2 on Phone, row gap 32). Each event: year (H3), a 53px marker
+ * (hairline at 19px, 12px muted dot at 13px; the current event a 16px brown dot at 11px)
+ * and title (Body/L) + description (Body/S, max 230px).
+ */
+interface Props {
+  tab: string;
+  heading: string;
+  events: { year: string; title: string; text: string; current?: boolean }[];
+}
+const { tab, heading, events } = Astro.props;
+---
+<section class="atl">
+  <div class="atl-folder">
+    <svg class="atl-tab" viewBox="0 0 178 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16C0 5.333 5.333 0 16 0H150C162 0 164 34 178 34H0Z" fill="var(--card)" /></svg>
+    <div class="atl-body">
+      <h3 class="atl-heading t-heading-h3">{heading}</h3>
+      <div class="atl-grid">
+        {events.map((e) => (
+          <div class="atl-event">
+            <h3 class="atl-year t-heading-h3">{e.year}</h3>
+            <div class="atl-marker">
+              <span class="atl-line" />
+              <span class:list={['atl-dot', e.current && 'atl-dot-now']} />
+            </div>
+            <div class="atl-text">
+              <p class="atl-title t-body-l">{e.title}</p>
+              <p class="atl-desc t-body-s">{e.text}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+    <p class="atl-tab-label t-label">{tab}</p>
+  </div>
+</section>
+<style>
+  .atl { display: flex; flex-direction: column; width: 100%; max-width: 1320px; padding: 0 20px 140px; }
+  .atl-folder { position: relative; display: flex; flex-direction: column; align-items: flex-start; width: 100%; }
+  .atl-tab { display: block; width: 211px; height: 34px; flex: none; }
+  .atl-body {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 45px; width: 100%;
+    padding: 58px 40px 64px; border-radius: 0 16px 16px 16px; background: var(--card);
+  }
+  .atl-heading { width: 100%; color: var(--brown); }
+  .atl-grid { display: grid; grid-template-columns: repeat(5, minmax(50px, 1fr)); grid-auto-rows: minmax(0, 1fr); width: 100%; }
+  .atl-event { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+  .atl-year { color: var(--brown); }
+  .atl-marker { position: relative; width: 100%; height: 53px; flex: none; }
+  .atl-line { position: absolute; top: 19px; left: 0; width: 100%; height: 1px; background: var(--line); }
+  .atl-dot { position: absolute; top: 13px; left: 0; width: 12px; height: 12px; border-radius: 99px; background: var(--on-brown-muted); }
+  .atl-dot-now { top: 11px; width: 16px; height: 16px; background: var(--brown); }
+  .atl-text { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; width: 100%; padding: 0 24px 0 0; }
+  .atl-title { width: 100%; color: var(--brown); }
+  .atl-desc { width: 100%; max-width: 230px; color: var(--soft); }
+  .atl-tab-label { position: absolute; top: 10px; left: 20px; white-space: pre; color: var(--soft); }
+  @media (max-width: 1439.98px) {
+    .atl { padding-bottom: 100px; }
+    .atl-body { gap: 40px; padding: 58px 32px 48px; }
+    .atl-grid { grid-template-columns: repeat(3, minmax(50px, 1fr)); row-gap: 32px; }
+  }
+  @media (max-width: 809.98px) {
+    .atl { padding-bottom: 72px; }
+    .atl-body { gap: 32px; padding: 52px 20px 40px; }
+    .atl-grid { grid-template-columns: repeat(2, minmax(50px, 1fr)); }
+  }
+</style>

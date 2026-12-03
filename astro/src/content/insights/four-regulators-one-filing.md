@@ -1,0 +1,26 @@
+---
+order: 6
+title: "Four regulators, one filing"
+slug: "four-regulators-one-filing"
+category: "Regulation"
+read_time: "8 min"
+excerpt: "Notes from a multi-jurisdiction licence application."
+cover: "/assets/lrz7MMNoe4ol8QEDqJiuaR1ltE.webp"
+cover_alt: "Dark vertical curtain folds with a bright band of light"
+author: ""
+date: "20 May 2025"
+featured: false
+lead: "Notes from a multi-jurisdiction licence application."
+author_profile: "lukas-brandt"
+section_1_title: "Map the regulators"
+section_1_text: "Before drafting anything, list every regulator, what each wants and by when. Four authorities rarely agree on format, and never on timing."
+section_2_title: "Sequence the filings"
+section_2_text: "Some approvals depend on others. Work out the order first, then the dates, then the drafts. A filing sent too early can restart a clock."
+section_3_title: "One file, many readers"
+section_3_text: "Each regulator reads the same facts for a different purpose. Write the core description once and adapt only the parts each one asks about."
+section_4_title: "Keep one source of truth"
+section_4_text: "Numbers and names change during an application. Keep one master document and generate every filing from it, so they never disagree."
+section_5_title: "Plan for questions"
+section_5_text: "Regulators ask questions, and quickly. Name who will answer, agree the facts in advance and keep a log of every answer given."
+pull_quote: "Four regulators, one filing: write it once and adapt it carefully."
+---

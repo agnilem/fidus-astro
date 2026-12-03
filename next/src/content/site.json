@@ -1,0 +1,1456 @@
+{
+  "companies": {
+    "hero": {
+      "pill": "For companies",
+      "titleStart": "Counsel for",
+      "titleEnd": "operating businesses.",
+      "lead": "Disputes, transactions and regulation for operating businesses. One partner owns the matter and the fee from first call to final signature."
+    },
+    "image": {
+      "src": "/assets/yUAE2IGT5Mey4SJ48lvBxfAQTtQ.webp",
+      "alt": "A hand resting on a closed folder at a boardroom table",
+      "width": 1280,
+      "height": 854
+    },
+    "facts": [
+      {
+        "label": "Typical size",
+        "value": "€5M – €500M"
+      },
+      {
+        "label": "Timeline",
+        "value": "6–10 weeks"
+      },
+      {
+        "label": "Fee",
+        "value": "Fixed per phase"
+      },
+      {
+        "label": "Lead partner",
+        "value": "Margaret Hallam"
+      }
+    ],
+    "services": {
+      "pill": "Services",
+      "title": "Six ways we work with companies",
+      "items": [
+        {
+          "title": "Corporate and M&A",
+          "text": "We act for buyers, sellers and boards on transactions between €5M and €500M: acquisitions, disposals, carve-outs and joint ventures."
+        },
+        {
+          "title": "Disputes and arbitration",
+          "text": "Commercial litigation and arbitration, with early settlement as a skill. Half our disputes end before a hearing."
+        },
+        {
+          "title": "Regulatory and compliance",
+          "text": "Licensing, data protection and sector regulation, filed once and cleared across jurisdictions."
+        },
+        {
+          "title": "Employment and incentives",
+          "text": "Executive terms, restructurings and equity plans, agreed without a tribunal claim."
+        },
+        {
+          "title": "Tax and structuring",
+          "text": "Holding structures, cross-border flows and transaction tax, designed before the deal is signed."
+        },
+        {
+          "title": "Board and governance",
+          "text": "Directors’ duties, shareholder agreements and the decisions that need a paper trail."
+        }
+      ]
+    },
+    "pricing": {
+      "fee": {
+        "tab": "How we price it",
+        "title": "Fixed fee per phase",
+        "text": "Diligence, negotiation and completion are each quoted in writing before work starts. Success fees only where you ask for them."
+      },
+      "timeline": {
+        "tab": "Typical timeline",
+        "phases": [
+          {
+            "name": "Diligence",
+            "duration": "3–4 weeks",
+            "offset": 0,
+            "width": 35.12,
+            "tone": "dark"
+          },
+          {
+            "name": "Negotiation",
+            "duration": "2–3 weeks",
+            "offset": 35.12,
+            "width": 26.34,
+            "tone": "dark"
+          },
+          {
+            "name": "Completion",
+            "duration": "1–2 weeks",
+            "offset": 61.46,
+            "width": 17.56,
+            "tone": "light"
+          }
+        ]
+      }
+    },
+    "whoLeads": {
+      "pill": "Who leads",
+      "title": "A partner on the matter from the first call",
+      "partners": [
+        {
+          "name": "Margaret Hallam",
+          "role": "Managing partner · Corporate and M&A",
+          "bio": "Has closed more than 90 transactions, most of them for the second time.",
+          "image": "/assets/0PP2wO6DTV6GqX2t3iDb5SOi2Y.webp",
+          "alt": "Portrait of Margaret Hallam, managing partner"
+        },
+        {
+          "name": "Lukas Brandt",
+          "role": "Partner · Regulatory and compliance",
+          "bio": "Writes the regulator’s questions before they are asked.",
+          "image": "/assets/MTQfjyH7yxlAPum4afWpvNsLNR0.webp",
+          "alt": "Portrait of Lukas Brandt, partner"
+        }
+      ]
+    },
+    "related": {
+      "title": "Related matters",
+      "button": {
+        "label": "All matters",
+        "href": "/matters"
+      },
+      "categories": [
+        "M&A",
+        "Disputes",
+        "Regulatory",
+        "Employment"
+      ],
+      "limit": 3,
+      "prefix": "Matter No."
+    },
+    "faq": {
+      "pill": "FAQ",
+      "title": "Questions we hear before the first call",
+      "items": [
+        {
+          "question": "Do you act for buyers and sellers?",
+          "answer": "Yes, never on the same transaction."
+        },
+        {
+          "question": "What is the smallest matter you take?",
+          "answer": "We look at anything where the legal risk is out of proportion to the size."
+        },
+        {
+          "question": "Can you work with our existing counsel?",
+          "answer": "Yes. We are often brought in for one phase."
+        }
+      ]
+    }
+  },
+  "funds": {
+    "hero": {
+      "pill": "For founders and funds",
+      "titleStart": "Counsel for",
+      "titleEnd": "founders and funds.",
+      "lead": "Financings, exits and the hard conversations in between. Counsel who has sat on both sides of the table and says so."
+    },
+    "image": {
+      "src": "/assets/zE7frJ85Xp7DW8luZgGi9T95mE.webp",
+      "alt": "A cafe table with a term sheet and two coffees",
+      "width": 1280,
+      "height": 854
+    },
+    "facts": [
+      {
+        "label": "Typical size",
+        "value": "Rounds €1M – €50M"
+      },
+      {
+        "label": "Timeline",
+        "value": "3–6 weeks"
+      },
+      {
+        "label": "Fee",
+        "value": "Fixed, with a cap"
+      },
+      {
+        "label": "Lead partner",
+        "value": "Priya Raman"
+      }
+    ],
+    "services": {
+      "pill": "Services",
+      "title": "Six ways we work with founders and funds",
+      "items": [
+        {
+          "title": "Venture financings",
+          "text": "Seed to growth rounds, negotiated from the founder’s side or the lead investor’s, with protections kept in the term sheet."
+        },
+        {
+          "title": "Founder equity and options",
+          "text": "Vesting, cap-table clean-ups and option plans that the people holding them can actually understand."
+        },
+        {
+          "title": "Exits and secondaries",
+          "text": "Trade sales, partial exits and secondary transactions, priced before they start."
+        },
+        {
+          "title": "Fund formation",
+          "text": "Structures, limited partnership agreements and side letters for emerging and established managers."
+        },
+        {
+          "title": "Investor governance",
+          "text": "Reserved matters, information rights and the board conversations nobody enjoys."
+        },
+        {
+          "title": "Founder disputes",
+          "text": "Disagreements between founders, or with an investor, settled early, quietly and in writing."
+        }
+      ]
+    },
+    "pricing": {
+      "fee": {
+        "tab": "How we price it",
+        "title": "Fixed fee per round",
+        "text": "Every round is quoted with a written cap before work starts. Success fees only where you ask for them."
+      },
+      "timeline": {
+        "tab": "Typical timeline",
+        "phases": [
+          {
+            "name": "Term sheet",
+            "duration": "1 week",
+            "offset": 0,
+            "width": 12.2,
+            "tone": "dark"
+          },
+          {
+            "name": "Documents",
+            "duration": "2–3 weeks",
+            "offset": 12.2,
+            "width": 36.59,
+            "tone": "dark"
+          },
+          {
+            "name": "Closing",
+            "duration": "1–2 weeks",
+            "offset": 48.78,
+            "width": 24.39,
+            "tone": "light"
+          }
+        ]
+      }
+    },
+    "whoLeads": {
+      "pill": "Who leads",
+      "title": "A partner on the matter from the first call",
+      "partners": [
+        {
+          "name": "Priya Raman",
+          "role": "Partner · Venture and growth equity",
+          "bio": "Founder first, lawyer second; sits on two startup boards.",
+          "image": "/assets/Gi2z4QOE7rPrYCYq9p5hgCyfxE.webp",
+          "alt": "Portrait of Priya Raman, partner"
+        },
+        {
+          "name": "Daniel Okafor",
+          "role": "Partner · Disputes and arbitration",
+          "bio": "Believes the best hearing is the one that does not happen.",
+          "image": "/assets/J9sOOeG8HsWIjN2iVqDtNt76Oc.webp",
+          "alt": "Portrait of Daniel Okafor, partner"
+        }
+      ]
+    },
+    "related": {
+      "title": "Related matters",
+      "button": {
+        "label": "All matters",
+        "href": "/matters"
+      },
+      "categories": [
+        "Venture",
+        "Tax"
+      ],
+      "limit": 3,
+      "prefix": "Matter No."
+    },
+    "faq": {
+      "pill": "FAQ",
+      "title": "Questions we hear before the first call",
+      "items": [
+        {
+          "question": "Do you act for founders and investors?",
+          "answer": "Yes, never on the same round."
+        },
+        {
+          "question": "What is the smallest round you take?",
+          "answer": "We take rounds from €1M. Below that, we offer a fixed-fee term sheet review."
+        },
+        {
+          "question": "Can you join mid-round?",
+          "answer": "Yes. We can step in at term sheet or at documents, and we will tell you on the first call what is still open."
+        }
+      ]
+    }
+  },
+  "seo": {
+    "/": {
+      "title": "Fidus | Independent law and advisory firm",
+      "description": "Independent law and advisory firm. We take on fewer matters, staff them with partners, and stay until the outcome is on paper.",
+      "image": "/og/fidus.png"
+    },
+    "/companies": {
+      "title": "Companies | Fidus",
+      "description": "Disputes, transactions and regulation for operating businesses. One partner owns the matter and the fee from first call to final signature.",
+      "image": "/og/fidus.png"
+    },
+    "/funds": {
+      "title": "Founders and funds | Fidus",
+      "description": "Financings, exits and the hard conversations in between. Counsel who has sat on both sides of the table and says so.",
+      "image": "/og/fidus.png"
+    },
+    "/matters": {
+      "title": "Matters | Fidus",
+      "description": "A selection of work we are allowed to talk about. Client names are shown with permission; others are described by sector.",
+      "image": "/og/fidus.png"
+    },
+    "/matters/[slug]": {
+      "title": "Matter | Fidus",
+      "description": "A Fidus matter: the situation, what we did and the outcome.",
+      "image": "/og/fidus.png"
+    },
+    "/about": {
+      "title": "About | Fidus",
+      "description": "Fidus was founded in 2012 by three partners who wanted to practise law without the pyramid. Today we are 24 people in three offices. Every matter has a partner on it.",
+      "image": "/og/fidus.png"
+    },
+    "/contact": {
+      "title": "Contact | Fidus",
+      "description": "Tell us what you are facing. A partner will reply within one working day. The first conversation is free and confidential.",
+      "image": "/og/fidus.png"
+    },
+    "/insights": {
+      "title": "Insights | Fidus",
+      "description": "Short notes on the questions clients actually ask. Nothing here is legal advice.",
+      "image": "/og/fidus.png"
+    },
+    "/insights/[slug]": {
+      "title": "Insight | Fidus",
+      "description": "A short note from Fidus.",
+      "image": "/og/fidus.png"
+    },
+    "/terms": {
+      "title": "Terms & Conditions | Fidus",
+      "description": "The terms that apply when you use the Fidus website and contact the firm. Last updated 2 December 2026.",
+      "image": "/og/fidus.png"
+    },
+    "/privacy": {
+      "title": "Privacy Policy | Fidus",
+      "description": "How Fidus collects, uses and protects personal data when you use our website or contact the firm. Last updated 2 December 2026.",
+      "image": "/og/fidus.png"
+    },
+    "/404": {
+      "title": "Page not found | Fidus",
+      "description": "This matter is not on file. The page you are looking for has moved or never existed.",
+      "image": "/og/fidus.png",
+      "noindex": true
+    }
+  },
+  "jsonLd": {
+    "site": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":[\"Organization\",\"LegalService\"],\"@id\":\"https://fidus.startfrom.co/#organization\",\"name\":\"Fidus\",\"url\":\"https://fidus.startfrom.co/\",\"description\":\"Independent law and advisory firm. We take on fewer matters, staff them with partners, and stay until the outcome is on paper.\",\"email\":\"hello@example.com\",\"foundingDate\":\"2012\",\"areaServed\":[\"London\",\"New York\",\"Singapore\"],\"location\":[{\"@type\":\"Place\",\"name\":\"London office\"},{\"@type\":\"Place\",\"name\":\"New York office\"},{\"@type\":\"Place\",\"name\":\"Singapore office\"}],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer service\",\"email\":\"hello@example.com\",\"availableLanguage\":\"English\"}},{\"@type\":\"WebSite\",\"@id\":\"https://fidus.startfrom.co/#website\",\"url\":\"https://fidus.startfrom.co/\",\"name\":\"Fidus\",\"publisher\":{\"@id\":\"https://fidus.startfrom.co/#organization\"}}]}",
+    "/about": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AboutPage\",\"@id\":\"https://fidus.startfrom.co/about#webpage\",\"url\":\"https://fidus.startfrom.co/about\",\"name\":\"About Fidus\",\"description\":\"Fidus was founded in 2012 by three partners who wanted to practise law without the pyramid. Today we are 24 people in three offices. Every matter has a partner on it.\",\"isPartOf\":{\"@id\":\"https://fidus.startfrom.co/#website\"},\"about\":{\"@id\":\"https://fidus.startfrom.co/#organization\"},\"breadcrumb\":{\"@id\":\"https://fidus.startfrom.co/about#breadcrumb\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://fidus.startfrom.co/about#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fidus.startfrom.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"About Fidus\",\"item\":\"https://fidus.startfrom.co/about\"}]}]}",
+    "/contact": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ContactPage\",\"@id\":\"https://fidus.startfrom.co/contact#webpage\",\"url\":\"https://fidus.startfrom.co/contact\",\"name\":\"Contact Fidus\",\"description\":\"Tell us what you are facing. A partner will reply within one working day. The first conversation is free and confidential.\",\"isPartOf\":{\"@id\":\"https://fidus.startfrom.co/#website\"},\"about\":{\"@id\":\"https://fidus.startfrom.co/#organization\"},\"breadcrumb\":{\"@id\":\"https://fidus.startfrom.co/contact#breadcrumb\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://fidus.startfrom.co/contact#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fidus.startfrom.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact Fidus\",\"item\":\"https://fidus.startfrom.co/contact\"}]}]}",
+    "/companies": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://fidus.startfrom.co/companies#webpage\",\"url\":\"https://fidus.startfrom.co/companies\",\"name\":\"Counsel for operating businesses\",\"description\":\"Disputes, transactions and regulation for operating businesses. One partner owns the matter and the fee from first call to final signature.\",\"isPartOf\":{\"@id\":\"https://fidus.startfrom.co/#website\"},\"about\":{\"@id\":\"https://fidus.startfrom.co/#organization\"},\"breadcrumb\":{\"@id\":\"https://fidus.startfrom.co/companies#breadcrumb\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://fidus.startfrom.co/companies#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fidus.startfrom.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Counsel for operating businesses\",\"item\":\"https://fidus.startfrom.co/companies\"}]}]}",
+    "/funds": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://fidus.startfrom.co/funds#webpage\",\"url\":\"https://fidus.startfrom.co/funds\",\"name\":\"Counsel for founders and funds\",\"description\":\"Financings, exits and the hard conversations in between. Counsel who has sat on both sides of the table and says so.\",\"isPartOf\":{\"@id\":\"https://fidus.startfrom.co/#website\"},\"about\":{\"@id\":\"https://fidus.startfrom.co/#organization\"},\"breadcrumb\":{\"@id\":\"https://fidus.startfrom.co/funds#breadcrumb\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://fidus.startfrom.co/funds#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fidus.startfrom.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Counsel for founders and funds\",\"item\":\"https://fidus.startfrom.co/funds\"}]}]}",
+    "/matters": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https://fidus.startfrom.co/matters#webpage\",\"url\":\"https://fidus.startfrom.co/matters\",\"name\":\"Matters\",\"description\":\"A selection of work we are allowed to talk about. Client names are shown with permission; others are described by sector.\",\"isPartOf\":{\"@id\":\"https://fidus.startfrom.co/#website\"},\"about\":{\"@id\":\"https://fidus.startfrom.co/#organization\"},\"breadcrumb\":{\"@id\":\"https://fidus.startfrom.co/matters#breadcrumb\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://fidus.startfrom.co/matters#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fidus.startfrom.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Matters\",\"item\":\"https://fidus.startfrom.co/matters\"}]}]}",
+    "/insights": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https://fidus.startfrom.co/insights#webpage\",\"url\":\"https://fidus.startfrom.co/insights\",\"name\":\"Insights\",\"description\":\"Short notes on the questions clients actually ask. Nothing here is legal advice.\",\"isPartOf\":{\"@id\":\"https://fidus.startfrom.co/#website\"},\"about\":{\"@id\":\"https://fidus.startfrom.co/#organization\"},\"breadcrumb\":{\"@id\":\"https://fidus.startfrom.co/insights#breadcrumb\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://fidus.startfrom.co/insights#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fidus.startfrom.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Insights\",\"item\":\"https://fidus.startfrom.co/insights\"}]}]}",
+    "/terms": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://fidus.startfrom.co/terms#webpage\",\"url\":\"https://fidus.startfrom.co/terms\",\"name\":\"Terms & Conditions\",\"description\":\"The terms that apply when you use the Fidus website and contact the firm. Last updated 2 December 2026.\",\"isPartOf\":{\"@id\":\"https://fidus.startfrom.co/#website\"},\"about\":{\"@id\":\"https://fidus.startfrom.co/#organization\"},\"breadcrumb\":{\"@id\":\"https://fidus.startfrom.co/terms#breadcrumb\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://fidus.startfrom.co/terms#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fidus.startfrom.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Terms & Conditions\",\"item\":\"https://fidus.startfrom.co/terms\"}]}]}",
+    "/privacy": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://fidus.startfrom.co/privacy#webpage\",\"url\":\"https://fidus.startfrom.co/privacy\",\"name\":\"Privacy Policy\",\"description\":\"How Fidus collects, uses and protects personal data when you use our website or contact the firm. Last updated 2 December 2026.\",\"isPartOf\":{\"@id\":\"https://fidus.startfrom.co/#website\"},\"about\":{\"@id\":\"https://fidus.startfrom.co/#organization\"},\"breadcrumb\":{\"@id\":\"https://fidus.startfrom.co/privacy#breadcrumb\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://fidus.startfrom.co/privacy#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fidus.startfrom.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://fidus.startfrom.co/privacy\"}]}]}"
+  },
+  "about": {
+    "hero": {
+      "headline": "A small firm,",
+      "headlineSoft": " on purpose.",
+      "lead": "Fidus was founded in 2012 by three partners who wanted to practise law without the pyramid. Today we are 24 people in three offices. Every matter has a partner on it."
+    },
+    "cover": {
+      "src": "/assets/7VagimKJkTrCWot4VfoJBkVhEo.webp",
+      "alt": "A hand resting on a closed folder at a boardroom table",
+      "width": 1536,
+      "height": 1024
+    },
+    "facts": [
+      {
+        "value": "2012",
+        "label": "Founded in London"
+      },
+      {
+        "value": "24",
+        "label": "People across the firm"
+      },
+      {
+        "value": "3",
+        "label": "Offices on three continents"
+      },
+      {
+        "value": "217",
+        "label": "Matters closed"
+      }
+    ],
+    "principles": {
+      "pill": "Principles",
+      "heading": "Four habits we do not compromise on",
+      "items": [
+        {
+          "number": "01",
+          "title": "Partners do the work.",
+          "text": "You will not meet a partner at the pitch and an associate at the closing."
+        },
+        {
+          "number": "02",
+          "title": "We quote before we start.",
+          "text": "Fixed fees, written scope, no surprises on the invoice."
+        },
+        {
+          "number": "03",
+          "title": "We say when not to fight.",
+          "text": "Half our disputes settle early because we tell clients when the numbers say so."
+        },
+        {
+          "number": "04",
+          "title": "We write things down.",
+          "text": "Every call ends with a short note: what was decided, what happens next, who does it."
+        }
+      ]
+    },
+    "timeline": {
+      "tab": "Firm file / 2012 – 2025",
+      "heading": "Thirteen years, three offices",
+      "events": [
+        {
+          "year": "2012",
+          "title": "Founded in London",
+          "text": "Three partners, one room, no pyramid."
+        },
+        {
+          "year": "2016",
+          "title": "Venture practice opens",
+          "text": "Founder-side work becomes a second pillar."
+        },
+        {
+          "year": "2019",
+          "title": "New York office",
+          "text": "Cross-border deals get a partner on both sides."
+        },
+        {
+          "year": "2022",
+          "title": "Singapore office",
+          "text": "Coverage across three time zones."
+        },
+        {
+          "year": "2025",
+          "title": "Fee guide published",
+          "text": "Our pricing, in writing, for anyone to read.",
+          "current": true
+        }
+      ]
+    },
+    "offices": {
+      "pill": "Offices",
+      "heading": "Three offices, one standard",
+      "items": [
+        {
+          "tab": "Lead office",
+          "city": "London",
+          "street": "12 Example Lane, London EC4A 0AA",
+          "phone": "+1 555 555 0124",
+          "phoneHref": "tel:+15555550124",
+          "hours": "Mon–Fri 9:00–18:00"
+        },
+        {
+          "tab": "Office",
+          "city": "New York",
+          "street": "100 Example Avenue, New York NY 10001",
+          "phone": "+1 555 555 0123",
+          "phoneHref": "tel:+15555550123",
+          "hours": "Mon–Fri 9:00–18:00"
+        },
+        {
+          "tab": "Office",
+          "city": "Singapore",
+          "street": "8 Example Quay, Singapore 049318",
+          "phone": "+1 555 555 0125",
+          "phoneHref": "tel:+15555550125",
+          "hours": "Mon–Fri 9:00–18:00"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "headline": "Tell us what",
+      "headlineSoft": " you are facing",
+      "lead": "A partner will reply within one working day. The first conversation is free and confidential."
+    },
+    "details": [
+      {
+        "label": "Email",
+        "value": "hello@example.com"
+      },
+      {
+        "label": "Phone",
+        "value": "+1 555 555 0124"
+      },
+      {
+        "label": "Hours",
+        "value": "Mon–Fri 9:00–18:00"
+      }
+    ],
+    "next": {
+      "title": "What happens next",
+      "steps": [
+        "A partner reads your note.",
+        "We call you within one working day.",
+        "If we can help, you get a written fee quote in five days."
+      ]
+    },
+    "form": {
+      "tab": "Fill the form:",
+      "action": "",
+      "fields": {
+        "name": {
+          "name": "name",
+          "placeholder": "Full name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        "email": {
+          "name": "email",
+          "placeholder": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email"
+        },
+        "company": {
+          "name": "company",
+          "placeholder": "Company (optional)",
+          "type": "text",
+          "required": false,
+          "autocomplete": "organization"
+        },
+        "phone": {
+          "name": "phone",
+          "placeholder": "Phone (optional)",
+          "type": "tel",
+          "required": false,
+          "autocomplete": "tel"
+        }
+      },
+      "topic": {
+        "label": "What is it about?",
+        "name": "topic",
+        "options": [
+          "M&A",
+          "Venture",
+          "Disputes",
+          "Regulatory",
+          "Employment",
+          "Tax",
+          "Not sure yet"
+        ],
+        "checked": "M&A"
+      },
+      "message": {
+        "label": "Your message",
+        "name": "message",
+        "placeholder": "Tell us briefly what is happening, what is at stake, and by when.",
+        "required": true
+      },
+      "consent": {
+        "name": "consent",
+        "label": "I agree to be contacted about this enquiry.",
+        "required": true
+      },
+      "note": "We reply within one working day. Everything you send stays confidential.",
+      "submit": {
+        "label": "Send",
+        "sending": "Sending…",
+        "success": "Sent",
+        "error": "Try again"
+      },
+      "noscript": "Enable JavaScript to submit this form"
+    },
+    "offices": {
+      "pill": "Offices",
+      "heading": "Three offices, one standard",
+      "items": [
+        {
+          "tab": "Lead office",
+          "city": "London",
+          "street": "12 Example Lane, London EC4A 0AA",
+          "phone": "+1 555 555 0124",
+          "phoneHref": "tel:+15555550124",
+          "hours": "Mon–Fri 9:00–18:00"
+        },
+        {
+          "tab": "Office",
+          "city": "New York",
+          "street": "100 Example Avenue, New York NY 10001",
+          "phone": "+1 555 555 0123",
+          "phoneHref": "tel:+15555550123",
+          "hours": "Mon–Fri 9:00–18:00"
+        },
+        {
+          "tab": "Office",
+          "city": "Singapore",
+          "street": "8 Example Quay, Singapore 049318",
+          "phone": "+1 555 555 0125",
+          "phoneHref": "tel:+15555550125",
+          "hours": "Mon–Fri 9:00–18:00"
+        }
+      ]
+    }
+  },
+  "terms": {
+    "hero": {
+      "headline": "Terms &",
+      "headlineSoft": " conditions",
+      "lead": "These terms apply when you use this website or get in touch with us. Please read them before you do. Last updated 2 December 2026."
+    },
+    "pill": "Legal",
+    "heading": "The rules of using this site",
+    "note": "Questions about these terms? Write to hello@example.com.",
+    "rows": [
+      {
+        "number": "01",
+        "title": "Acceptance of terms",
+        "text": "By using this website or contacting the firm through it, you agree to these terms. If you do not agree, please do not use the site."
+      },
+      {
+        "number": "02",
+        "title": "What this site is",
+        "text": "This site describes Fidus and the work we do. It is general information and does not constitute legal advice. Do not rely on it for any specific matter."
+      },
+      {
+        "number": "03",
+        "title": "No lawyer-client relationship",
+        "text": "Sending us a message through the site does not create a lawyer-client relationship. That begins only when we confirm in writing that we act for you, and agree the scope and fees."
+      },
+      {
+        "number": "04",
+        "title": "Confidentiality of enquiries",
+        "text": "We treat what you send us as confidential. Until we have cleared conflicts, please share only what we need to understand the problem, and nothing privileged or sensitive beyond that."
+      },
+      {
+        "number": "05",
+        "title": "Fees and engagement",
+        "text": "Fees are agreed in a written engagement letter before work starts. Nothing on this site is an offer to act for a fixed fee or a promise of a particular outcome."
+      },
+      {
+        "number": "06",
+        "title": "Intellectual property",
+        "text": "The text, images and design of this site belong to Fidus or its licensors. You may read and share pages for personal or internal business use, but may not copy or republish them without our written consent."
+      },
+      {
+        "number": "07",
+        "title": "Third-party links",
+        "text": "Some pages link to other websites. We do not control them and are not responsible for their content or privacy practices."
+      },
+      {
+        "number": "08",
+        "title": "Limitation of liability",
+        "text": "We take care to keep the site accurate and up to date, but provide it as is. To the extent the law allows, Fidus is not liable for loss arising from your use of, or reliance on, the site."
+      },
+      {
+        "number": "09",
+        "title": "Governing law",
+        "text": "These terms are governed by the law of England and Wales. Courts there have exclusive jurisdiction, unless mandatory local law says otherwise."
+      },
+      {
+        "number": "10",
+        "title": "Changes and contact",
+        "text": "We may update these terms from time to time. The date above shows the latest version. For any question about them, write to hello@example.com."
+      }
+    ]
+  },
+  "privacy": {
+    "hero": {
+      "headline": "Privacy",
+      "headlineSoft": " policy",
+      "lead": "What we collect, why we collect it and what you can do about it. We keep it short and plain. Last updated 2 December 2026."
+    },
+    "pill": "Legal",
+    "heading": "How we handle your data",
+    "note": "Questions about your data? Write to hello@example.com.",
+    "rows": [
+      {
+        "number": "01",
+        "title": "Who we are",
+        "text": "Fidus is an independent law and advisory firm with offices in London, New York and Singapore. We are the controller of the personal data described in this policy."
+      },
+      {
+        "number": "02",
+        "title": "What we collect",
+        "text": "Details you give us when you write to us: name, email, phone, company and the content of your message. We also collect basic technical data, such as pages visited and device type, through standard site analytics."
+      },
+      {
+        "number": "03",
+        "title": "How we use it",
+        "text": "To reply to your enquiry, assess whether we can help, run conflict checks, and keep the site secure and working. We do not use your data for automated decision-making."
+      },
+      {
+        "number": "04",
+        "title": "Why we may process it",
+        "text": "To take steps you ask for before we act for you, to meet legal and regulatory duties, and for our legitimate interest in running and improving the firm. Where we rely on consent, you can withdraw it at any time."
+      },
+      {
+        "number": "05",
+        "title": "Who we share it with",
+        "text": "Only with people who need it: our partners and staff, and service providers who host the site or provide email and analytics under written terms. We do not sell personal data."
+      },
+      {
+        "number": "06",
+        "title": "How long we keep it",
+        "text": "Enquiries that do not become a matter are deleted after 12 months. Client files are kept for the period our regulators and the law require, then destroyed securely."
+      },
+      {
+        "number": "07",
+        "title": "Your rights",
+        "text": "You may ask to see, correct, delete or move your data, and to object to or restrict how we use it. To exercise a right, write to us. You may also complain to your local data protection authority."
+      },
+      {
+        "number": "08",
+        "title": "Cookies",
+        "text": "The site uses a small number of cookies for essential functions and anonymous analytics. You can block them in your browser settings without losing access to the site."
+      },
+      {
+        "number": "09",
+        "title": "Changes and contact",
+        "text": "We may update this policy from time to time. The date above shows the latest version. For any question about it, write to hello@example.com."
+      }
+    ]
+  },
+  "notFound": {
+    "code": "404",
+    "stamp": "NOT ON FILE",
+    "headline": "This matter is",
+    "headlineSoft": "not on file.",
+    "lead": "The page you are looking for has moved or never existed.",
+    "buttons": [
+      {
+        "label": "Back to home",
+        "href": "/",
+        "variant": "primary"
+      },
+      {
+        "label": "See matters",
+        "href": "/matters",
+        "variant": "outline"
+      }
+    ]
+  },
+  "matters": {
+    "title": "Matters",
+    "facts": [
+      {
+        "value": "217",
+        "label": "Matters closed since 2012"
+      },
+      {
+        "value": "€3.4B",
+        "label": "Advised across all matters"
+      },
+      {
+        "value": "14",
+        "label": "Jurisdictions with a live matter"
+      }
+    ],
+    "intro": "A selection of work we are allowed to talk about. Client names are shown with permission; others are described by sector.",
+    "filters": [
+      {
+        "label": "All",
+        "value": ""
+      },
+      {
+        "label": "M&A",
+        "value": "M&A"
+      },
+      {
+        "label": "Venture",
+        "value": "Venture"
+      },
+      {
+        "label": "Disputes",
+        "value": "Disputes"
+      },
+      {
+        "label": "Regulatory",
+        "value": "Regulatory"
+      },
+      {
+        "label": "Employment",
+        "value": "Employment"
+      },
+      {
+        "label": "Tax",
+        "value": "Tax"
+      }
+    ],
+    "viewGrid": "Grid",
+    "viewIndex": "Index",
+    "folderPrefix": "Matter No.",
+    "empty": "No matters in this practice yet.",
+    "indexHeader": {
+      "number": "No.",
+      "matter": "Matter",
+      "practice": "Practice",
+      "year": "Year",
+      "outcome": "Outcome"
+    },
+    "indexArrow": "→"
+  },
+  "matter": {
+    "seo": {
+      "title": "Matter | Fidus",
+      "description": "A Fidus matter: the situation, what we did and the outcome."
+    },
+    "pillPrefix": "Matter No.",
+    "facts": {
+      "client": "Client",
+      "sector": "Sector",
+      "value": "Value",
+      "duration": "Duration",
+      "team": "Team"
+    },
+    "caseIndexLabel": "In this case",
+    "sections": [
+      {
+        "id": "situation",
+        "number": "01",
+        "title": "The situation"
+      },
+      {
+        "id": "what-we-did",
+        "number": "02",
+        "title": "What we did"
+      },
+      {
+        "id": "outcome",
+        "number": "03",
+        "title": "The outcome"
+      }
+    ],
+    "outcomeTitle": "Numbers that held",
+    "outcomePill": "The outcome",
+    "timelineTitle": "182 days, start to signing",
+    "timelinePrefix": "Matter file /",
+    "clientVoicePill": "Client voice",
+    "teamPill": "Matter team",
+    "teamText": "One partner and two associates, from first call to signing.",
+    "nextPrefix": "Next matter ·",
+    "nextButton": "Read the case"
+  },
+  "insights": {
+    "seo": {
+      "title": "Insights | Fidus",
+      "description": "Short notes on the questions clients actually ask. Nothing here is legal advice."
+    },
+    "hero": {
+      "title": "Insights",
+      "facts": [
+        {
+          "value": "6",
+          "label": "Notes published this year"
+        },
+        {
+          "value": "4–8",
+          "label": "Minutes to read each"
+        }
+      ],
+      "intro": "Short notes on the questions clients actually ask. Nothing here is legal advice."
+    },
+    "filters": [
+      {
+        "label": "All",
+        "value": ""
+      },
+      {
+        "label": "Transactions",
+        "value": "Transactions"
+      },
+      {
+        "label": "Venture",
+        "value": "Venture"
+      },
+      {
+        "label": "Disputes",
+        "value": "Disputes"
+      },
+      {
+        "label": "Employment",
+        "value": "Employment"
+      },
+      {
+        "label": "Regulation",
+        "value": "Regulation"
+      },
+      {
+        "label": "Fees",
+        "value": "Fees"
+      }
+    ],
+    "featured": {
+      "readLabel": "Read article",
+      "avatar": {
+        "src": "/assets/GyQzbXFY03wG2BAuYlJj54IkPZo.webp",
+        "alt": "Portrait of the article author"
+      }
+    },
+    "card": {
+      "readLabel": "Read article",
+      "arrow": "→"
+    },
+    "newsletter": {
+      "title": "Notes, once a month",
+      "description": "One short note on a question clients asked us. No spam, no legal advice.",
+      "emailLabel": "Email",
+      "button": "Subscribe"
+    },
+    "loadMore": {
+      "label": "Load More",
+      "loadingLabel": "Load more notes"
+    },
+    "empty": "No matters in this practice yet."
+  },
+  "insight": {
+    "back": {
+      "label": "←  All insights",
+      "href": "/insights"
+    },
+    "readSeparator": "read  ·",
+    "share": {
+      "label": "Share",
+      "copy": {
+        "label": "Copy link",
+        "copied": "Copied",
+        "ariaLabel": "Copy link to this article"
+      },
+      "links": [
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com"
+        },
+        {
+          "label": "X",
+          "href": "https://x.com"
+        }
+      ]
+    },
+    "indexLabel": "In this article",
+    "disclaimer": "This article is general information, not legal advice. Please speak to a lawyer about your situation.",
+    "related": {
+      "heading": "Keep reading",
+      "card": {
+        "readLabel": "Read article",
+        "arrow": "→"
+      },
+      "more": {
+        "title": "More notes from the work",
+        "description": "Short notes on the questions clients actually ask.",
+        "button": {
+          "label": "All insights",
+          "href": "/insights"
+        }
+      }
+    }
+  },
+  "chrome": {
+    "navbar": {
+      "logo": "Fidus",
+      "logoHref": "/",
+      "label": "Primary",
+      "links": [
+        {
+          "label": "Practice",
+          "href": "/#practice"
+        },
+        {
+          "label": "Matters",
+          "href": "/matters"
+        },
+        {
+          "label": "Team",
+          "href": "/#team"
+        },
+        {
+          "label": "About us",
+          "href": "/about"
+        },
+        {
+          "label": "Insights",
+          "href": "/insights"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    "scrollMenu": {
+      "logo": "Fidus",
+      "logoLink": "/",
+      "showAfter": 120,
+      "links": [
+        {
+          "label": "Practice",
+          "link": "/#practice",
+          "subLinks": [
+            {
+              "label": "Companies",
+              "link": "/companies"
+            },
+            {
+              "label": "Funds",
+              "link": "/funds"
+            }
+          ]
+        },
+        {
+          "label": "Matters",
+          "link": "/matters"
+        },
+        {
+          "label": "Team",
+          "link": "/#team"
+        },
+        {
+          "label": "About us",
+          "link": "/about"
+        },
+        {
+          "label": "Insights",
+          "link": "/insights"
+        },
+        {
+          "label": "Contact",
+          "link": "/contact"
+        }
+      ]
+    },
+    "cta": {
+      "pill": "Contact us",
+      "heading": [
+        "Let’s make",
+        "an action plan"
+      ],
+      "emailIntro": "Prefer email? Drop us a line.",
+      "emailLabel": "hello@example.com  →",
+      "emailHref": "mailto:hello@example.com",
+      "textureAlt": "Dark brown textured background",
+      "tabLabel": "Fill the form:",
+      "form": {
+        "action": "",
+        "name": "Full name",
+        "email": "Email",
+        "message": "Your message",
+        "consent": "By sending this form I confirm that I have read and accept the Privacy Policy.",
+        "submit": "Send",
+        "sending": "Sending…",
+        "success": "Sent",
+        "error": "Try again"
+      }
+    },
+    "footer": {
+      "logo": "Fidus",
+      "logoHref": "/",
+      "about": "Independent law and advisory firm. We take on fewer matters, staff them with partners, and stay until the outcome is on paper.",
+      "navTitle": "Navigation",
+      "navLabel": "Footer",
+      "nav": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Practice",
+          "href": "/#practice"
+        },
+        {
+          "label": "Matters",
+          "href": "/matters"
+        },
+        {
+          "label": "Team",
+          "href": "/#team"
+        },
+        {
+          "label": "About us",
+          "href": "/about"
+        },
+        {
+          "label": "Insights",
+          "href": "/insights"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "officesTitle": "Offices",
+      "offices": [
+        {
+          "city": "London",
+          "phone": "+1 555 555 0124"
+        },
+        {
+          "city": "New York",
+          "phone": "+1 555 555 0123"
+        },
+        {
+          "city": "Singapore",
+          "phone": "+1 555 555 0125"
+        }
+      ],
+      "email": "hello@example.com",
+      "emailHref": "mailto:hello@example.com",
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com",
+          "icon": "linkedin"
+        },
+        {
+          "label": "X",
+          "href": "https://x.com",
+          "icon": "x"
+        },
+        {
+          "label": "Threads",
+          "href": "https://www.threads.com",
+          "icon": "threads"
+        }
+      ],
+      "copyright": "© 2026 Fidus.",
+      "legal": [
+        {
+          "label": "Terms",
+          "href": "/terms"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy"
+        }
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "headline": "Counsel for the work that defines a business",
+      "subheadline": "Independent law and advisory firm. We take on fewer matters, staff them with partners, and stay until the outcome is on paper.",
+      "button": {
+        "label": "Book a consultation",
+        "href": "/contact"
+      }
+    },
+    "stage": {
+      "image": "/assets/bAtAG6lDeCnIR16wAWpGnEyTlAE.webp",
+      "imageAlt": "A hand signing a document with a fountain pen at a dark wooden table",
+      "files": [
+        {
+          "label": "Matter No. 0417",
+          "title": "Halden Works acquired by a strategic buyer",
+          "signature": "M. Hallam",
+          "signer": "Margaret Hallam · Partner",
+          "date": "Signed 11 Apr 2025"
+        },
+        {
+          "label": "Matter No. 0392",
+          "title": "Supplier arbitration settled before hearing",
+          "signature": "D. Okafor",
+          "signer": "Daniel Okafor · Partner",
+          "date": "Signed 02 Nov 2024"
+        }
+      ]
+    },
+    "practice": {
+      "pill": "Practice",
+      "heading": [
+        "Two kinds of client,",
+        "one standard of care"
+      ],
+      "folder": {
+        "tabs": [
+          {
+            "label": "For companies",
+            "cover": "/assets/yUAE2IGT5Mey4SJ48lvBxfAQTtQ.webp",
+            "coverAlt": "A hand resting on a closed folder beside a glass of water at a boardroom table",
+            "caption": "One partner owns the matter and the fee from first call to final signature. Six practices, run by people who have done the work themselves.",
+            "services": [
+              {
+                "number": "01",
+                "name": "Corporate and M&A",
+                "description": "Acquisitions, disposals and joint ventures."
+              },
+              {
+                "number": "02",
+                "name": "Disputes and arbitration",
+                "description": "Litigation, with early settlement as a skill."
+              },
+              {
+                "number": "03",
+                "name": "Regulatory and compliance",
+                "description": "Licensing, data and sector rules."
+              },
+              {
+                "number": "04",
+                "name": "Employment and incentives",
+                "description": "Executive terms, restructuring, equity."
+              },
+              {
+                "number": "05",
+                "name": "Tax and structuring",
+                "description": "Holding structures and cross-border flows."
+              },
+              {
+                "number": "06",
+                "name": "Board and governance",
+                "description": "Directors’ duties and shareholder agreements."
+              }
+            ],
+            "button": {
+              "label": "Explore for companies",
+              "href": "/companies"
+            }
+          },
+          {
+            "label": "For founders and funds",
+            "cover": "/assets/zE7frJ85Xp7DW8luZgGi9T95mE.webp",
+            "coverAlt": "A hand resting on a closed folder beside a glass of water at a boardroom table",
+            "caption": "Financings, exits and the hard conversations in between. Counsel who has sat on both sides of the table and says so.",
+            "services": [
+              {
+                "number": "01",
+                "name": "Venture financings",
+                "description": "Seed to growth rounds, either side of the table."
+              },
+              {
+                "number": "02",
+                "name": "Founder equity and options",
+                "description": "Vesting, cap tables, plans people understand."
+              },
+              {
+                "number": "03",
+                "name": "Exits and secondaries",
+                "description": "Trade sales and partial exits, priced first."
+              },
+              {
+                "number": "04",
+                "name": "Fund formation",
+                "description": "Structures, LPAs and side letters."
+              },
+              {
+                "number": "05",
+                "name": "Investor governance",
+                "description": "Reserved matters and information rights."
+              },
+              {
+                "number": "06",
+                "name": "Founder disputes",
+                "description": "Settled early, quietly, in writing."
+              }
+            ],
+            "button": {
+              "label": "Explore for founders and funds",
+              "href": "/funds"
+            }
+          }
+        ]
+      }
+    },
+    "matters": {
+      "pill": "Matters",
+      "heading": [
+        "Matters that",
+        "set the terms",
+        "we are allowed to talk about"
+      ],
+      "prefix": "Matter No.",
+      "all": {
+        "image": "/assets/zpm4WCzm8jdUHP558vqgCf7GI8.webp",
+        "imageAlt": "Dark brown textured background",
+        "count": "217",
+        "text": "matters closed since 2012. Browse the ones we are allowed to talk about.",
+        "button": {
+          "label": "All matters",
+          "href": "/matters"
+        }
+      }
+    },
+    "approach": {
+      "pill": "Approach",
+      "heading": [
+        "Four steps,",
+        "one named partner"
+      ],
+      "steps": [
+        {
+          "tab": "Step 01",
+          "title": "Listen",
+          "text": "A first call with a partner, not an intake form. You describe the problem; we ask what a good outcome looks like."
+        },
+        {
+          "tab": "Step 02",
+          "title": "Assess",
+          "text": "Within five working days you receive a written view of the risk, the options and a fixed fee."
+        },
+        {
+          "tab": "Step 03",
+          "title": "Advise",
+          "text": "One accountable partner, weekly written updates, and no work billed that was not quoted."
+        },
+        {
+          "tab": "Step 04",
+          "title": "Act",
+          "text": "We negotiate, file or defend, and we stay on the matter until it is closed and documented."
+        }
+      ]
+    },
+    "trackRecord": {
+      "pill": "Track record",
+      "heading": [
+        "Numbers we",
+        "are willing to",
+        "be held to"
+      ],
+      "note": "Every figure is a closed matter, documented and verifiable on request.",
+      "figures": [
+        {
+          "number": "€3.4B",
+          "title": "Transaction value advised",
+          "text": "Sell-side and buy-side, mid-market and above."
+        },
+        {
+          "number": "94%",
+          "title": "Disputes resolved before hearing",
+          "text": "Settlement treated as a skill, not a defeat."
+        },
+        {
+          "number": "26",
+          "title": "Years of partner experience",
+          "text": "Combined, across London, New York and Singapore."
+        }
+      ]
+    },
+    "team": {
+      "pill": "Team",
+      "heading": [
+        "Meet the partners",
+        "behind every matter"
+      ],
+      "stage": {
+        "partners": [
+          {
+            "lawyer": "margaret-hallam",
+            "role": "Managing partner · Corporate and M&A",
+            "thumbAlt": "Thumbnail portrait of Margaret Hallam"
+          },
+          {
+            "lawyer": "daniel-okafor",
+            "role": "Partner · Disputes and arbitration",
+            "thumbAlt": "Thumbnail portrait of Daniel Okafor"
+          },
+          {
+            "lawyer": "priya-raman",
+            "role": "Partner · Venture and growth equity",
+            "thumbAlt": "Thumbnail portrait of Priya Raman"
+          },
+          {
+            "lawyer": "lukas-brandt",
+            "role": "Partner · Regulatory and compliance",
+            "thumbAlt": "Thumbnail portrait of Lukas Brandt"
+          },
+          {
+            "lawyer": "hannah-vos",
+            "role": "Partner · Employment and incentives",
+            "thumbAlt": "Thumbnail portrait of Hannah Vos"
+          },
+          {
+            "lawyer": "samuel-ito",
+            "role": "Of counsel · Tax and structuring",
+            "thumbAlt": "Thumbnail portrait of Samuel Ito"
+          }
+        ],
+        "filters": [
+          {
+            "label": "Corporate",
+            "partner": 0
+          },
+          {
+            "label": "Venture",
+            "partner": 2
+          },
+          {
+            "label": "Disputes",
+            "partner": 1
+          },
+          {
+            "label": "Regulatory",
+            "partner": 3
+          },
+          {
+            "label": "Employment",
+            "partner": 4
+          }
+        ]
+      }
+    },
+    "insights": {
+      "pill": "Insights",
+      "heading": [
+        "Notes",
+        "from the work"
+      ],
+      "readLabel": "Read article",
+      "arrow": "→"
+    },
+    "credentials": {
+      "label": "Memberships and recognition",
+      "logos": [
+        {
+          "id": "northgate",
+          "words": [
+            "NORTHGATE"
+          ]
+        },
+        {
+          "id": "meridian",
+          "words": [
+            "Meridian",
+            "ARBITRATION COUNCIL"
+          ]
+        },
+        {
+          "id": "halcyon",
+          "words": [
+            "halcyon",
+            "review"
+          ]
+        },
+        {
+          "id": "pike",
+          "words": [
+            "Pike & Corvin"
+          ]
+        },
+        {
+          "id": "atlas",
+          "words": [
+            "ATLAS",
+            "Counsel Network"
+          ]
+        }
+      ]
+    }
+  }
+}

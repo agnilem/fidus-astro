@@ -1,0 +1,26 @@
+---
+order: 1
+title: "What an escrow is really for"
+slug: "what-an-escrow-is-really-for"
+category: "Transactions"
+read_time: "5 min"
+excerpt: "Most escrows protect the buyer from the wrong risk. Here is how to size one."
+cover: "/assets/z17JXpwugzhlAQcfCV1yQ5BHvI.webp"
+cover_alt: "Warm tan leather sweeping in a smooth curved fold"
+author: "Margaret Hallam"
+date: "14 October 2025"
+featured: true
+lead: "An escrow holds back part of the price to cover what the buyer might find later. Most are sized by habit, not by risk."
+author_profile: "margaret-hallam"
+section_1_title: "What an escrow does and what it does not do"
+section_1_text: "An escrow is a sum held by a neutral third party after closing. If the buyer finds a breach of the warranties, it can claim against that sum instead of chasing the seller. What it does not do is make a bad deal safe: it covers the claims you can name, for as long as the agreement says, and no further."
+section_2_title: "Why 10% of price is a custom, not a calculation"
+section_2_text: "Ask a room of deal lawyers where the number comes from and you will hear the same answer: it is what the last deal had. Ten percent of price is a negotiating habit. It tells you nothing about the target, and it is often too large for a clean business and too small for a messy one."
+section_3_title: "How to size one"
+section_3_text: "Start with the exposures diligence has already found and price each at its likely cost. Add a margin for the ones it could not reach, scaled to how much of the business was open to inspection. Then set the term by when the evidence will arrive: most claims surface within the first full audit cycle, so nine to twelve months usually carries the risk."
+section_4_title: "Release mechanics that cause disputes"
+section_4_text: "Most escrow disputes are about paperwork, not facts. Who may give notice of a claim, and by when. What counts as a pending claim at the release date. Whether interest follows the principal. Write each of these down in the agreement, in plain words, before signing."
+section_5_title: "When to use insurance instead"
+section_5_text: "Warranty and indemnity insurance moves the risk from the seller’s pocket to an insurer’s balance sheet. It suits sellers who want a clean exit and buyers who accept exclusions for known issues. It costs a premium, usually paid by the buyer, and it never covers what diligence has already found."
+pull_quote: "An escrow should be as large as the risk and as short as the evidence."
+---

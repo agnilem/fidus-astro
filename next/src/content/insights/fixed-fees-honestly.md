@@ -1,0 +1,26 @@
+---
+order: 4
+title: "Fixed fees, honestly"
+slug: "fixed-fees-honestly"
+category: "Fees"
+read_time: "4 min"
+excerpt: "Why we quote before we start, and what happens when the scope moves."
+cover: "/assets/CSsVeH8F7o0iaEQH8Ht3iFtPA.webp"
+cover_alt: "Smooth gradient of warm tan fading to deep brown"
+author: ""
+date: "15 July 2025"
+featured: false
+lead: "Why we quote before we start, and what happens when the scope moves."
+author_profile: "margaret-hallam"
+section_1_title: "Why we quote first"
+section_1_text: "You should know what a piece of work costs before it begins. A written quote forces us to understand the work properly and gives you something to hold us to."
+section_2_title: "What a fixed fee covers"
+section_2_text: "A fixed fee covers the work described in the quote, from first call to closing. It includes the partner’s time, which is not billed on top."
+section_3_title: "When the scope moves"
+section_3_text: "Scope moves for good reasons: a new party, a late discovery, a changed deal. When it does, we say so quickly and explain what it changes."
+section_4_title: "How we agree changes"
+section_4_text: "Any change is agreed in writing before the work is done. You approve it, or we carry on within the original scope."
+section_5_title: "What you see on the invoice"
+section_5_text: "One line, one number. If the fee was fixed, the invoice shows the fee. No hours, no surprises, no extras you did not agree."
+pull_quote: "A fee you can predict is worth more than a rate you can negotiate."
+---

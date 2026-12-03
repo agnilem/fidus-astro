@@ -1,0 +1,42 @@
+---
+/**
+ * Framer "Case Index" component (W4coyPg3Q): sticky side index on the Matter page.
+ * Variants Situation / Did / Outcome = which item is active (brown dot + brown title).
+ * The page drives it with a scrollVariantEffect (onScrollTarget, threshold 0.5, replay):
+ * scripts/fx/case-index.js. Variant change: tween 0.4s ease [0.21, 0.61, 0.35, 1]. Links smooth-scroll.
+ */
+interface Item { number: string; title: string; href: string }
+interface Props {
+  label: string;
+  items: Item[];
+}
+const { label, items } = Astro.props;
+---
+<div class="ci-index" data-fx="case-index">
+  <p class="ci-label t-label">{label}</p>
+  {items.map((item, i) => (
+    <a class:list={['ci-item', i === 0 && 'is-active']} href={item.href} data-ci-target={item.href.split('#')[1]}>
+      <span class="ci-dot"></span>
+      <span class="ci-number t-label">{item.number}</span>
+      <span class="ci-title t-body-s">{item.title}</span>
+    </a>
+  ))}
+</div>
+<style>
+  .ci-index {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    width: 100%;
+    padding-top: 8px;
+    background: #ffffff;
+  }
+  .ci-label { color: var(--soft); }
+  .ci-item { display: flex; align-items: center; gap: 14px; cursor: pointer; }
+  .ci-dot { flex: none; width: 8px; height: 8px; border-radius: 99px; background: var(--line); transition: background-color 0.4s cubic-bezier(0.21, 0.61, 0.35, 1); }
+  .ci-number { color: var(--soft); }
+  .ci-title { color: var(--soft); transition: color 0.4s cubic-bezier(0.21, 0.61, 0.35, 1); }
+  .ci-item.is-active .ci-dot { background: var(--brown); }
+  .ci-item.is-active .ci-title { color: var(--brown); }
+</style>

@@ -1,0 +1,25 @@
+---
+/** Matter page "Case header" (rKl4iC9O_): "Matter No. 0417" pill and the h1 title. */
+interface Props {
+  prefix: string;
+  number: string;
+  title: string;
+}
+const { prefix, number, title } = Astro.props;
+---
+<section class="mhd-header">
+  <div class="mhd-pill t-label"><p>{prefix}</p><p>{number}</p></div>
+  <div class="mhd-titlewrap"><h1 class="mhd-title t-heading-h1">{title}</h1></div>
+</section>
+<style>
+  .mhd-header { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; width: 100%; max-width: 1320px; padding: 20px 20px 48px; }
+  .mhd-pill { position: relative; display: flex; gap: 4px; padding: 6px 12px; border-radius: 99px; box-shadow: inset 0 0 0 1px var(--soft); color: var(--brown); white-space: nowrap; }
+  .mhd-titlewrap { display: flex; flex-direction: column; width: 100%; }
+  .mhd-title { width: 100%; color: var(--brown); }
+  @media (max-width: 1439.98px) {
+    .mhd-header { padding: 40px 20px 32px; }
+  }
+  @media (max-width: 809.98px) {
+    .mhd-header { padding: 24px 16px 32px; }
+  }
+</style>

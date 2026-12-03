@@ -1,0 +1,26 @@
+---
+order: 5
+title: "A first-year guide to option plans"
+slug: "first-year-guide-to-option-plans"
+category: "Employment"
+read_time: "6 min"
+excerpt: "Who gets what, when it vests, and what happens at exit."
+cover: "/assets/ZJEh7ckQVM7ZtYCSzzjLkZ9YBg.webp"
+cover_alt: "Layered copper-brown ridges like scraped clay in raking light"
+author: ""
+date: "3 June 2025"
+featured: false
+lead: "Who gets what, when it vests, and what happens at exit."
+author_profile: "hannah-vos"
+section_1_title: "Who is eligible"
+section_1_text: "Decide early who receives options and why. A short written policy saves a long argument when the third hire asks what the first one got."
+section_2_title: "How vesting works"
+section_2_text: "Four years with a one-year cliff is the common pattern. Check what counts as leaving and whether unvested options lapse or are bought back."
+section_3_title: "What happens at exit"
+section_3_text: "Ask what happens to unvested options in a sale. Acceleration terms differ widely and are easier to agree before there is a buyer."
+section_4_title: "Tax in the first year"
+section_4_text: "The tax treatment depends on where the employee lives and how the plan is structured. Take advice before the first grant, not after it."
+section_5_title: "Keeping the plan simple"
+section_5_text: "A plan with two grant types and plain terms is easier to explain, to administer and to defend. Add complexity only when you can name the reason."
+pull_quote: "An option plan works when everyone can explain it in two sentences."
+---

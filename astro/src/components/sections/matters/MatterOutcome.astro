@@ -1,0 +1,51 @@
+---
+/** Matter page "Outcome" (rfnFtHcU8): dark panel "Numbers that held" with four metrics. */
+import Pill from '../../ui/Pill.astro';
+interface Metric { value: string; label: string }
+interface Props {
+  title: string;
+  pill: string;
+  metrics: Metric[];
+}
+const { title, pill, metrics } = Astro.props;
+---
+<section class="mo-outcome">
+  <div class="mo-panel">
+    <div class="mo-head">
+      <h3 class="mo-title t-heading-h3">{title}</h3>
+      <Pill label={pill} border="muted" tone="light" />
+    </div>
+    <div class="mo-metrics">
+      {metrics.map((m) => (
+        <div class="mo-metric">
+          <p class="mo-value t-numbers">{m.value}</p>
+          <p class="mo-label t-body-s">{m.label}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .mo-outcome { display: flex; flex-direction: column; width: 100%; max-width: 1320px; padding: 0 20px 120px; }
+  .mo-panel { display: flex; flex-direction: column; align-items: flex-start; gap: 72px; width: 100%; padding: 56px; border-radius: 16px; background: var(--brown); }
+  .mo-head { display: flex; justify-content: space-between; align-items: flex-start; width: 100%; }
+  .mo-title { color: var(--on-brown); }
+  .mo-metrics { display: flex; align-items: flex-start; width: 100%; }
+  .mo-metric { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; flex: 1 0 0; min-width: 0; padding: 0 0 0 32px; box-shadow: inset 1px 0 0 0 rgba(243, 238, 234, 0.16); }
+  .mo-metric:first-child { padding: 0 32px 0 0; box-shadow: none; }
+  .mo-value { color: var(--on-brown); white-space: nowrap; }
+  .mo-label { color: var(--on-brown-muted); white-space: nowrap; }
+  @media (max-width: 1439.98px) {
+    .mo-outcome { padding: 0 20px 80px; }
+    .mo-panel { gap: 56px; padding: 40px; }
+    .mo-metrics { flex-wrap: wrap; gap: 40px 0; }
+    .mo-metric { flex: none; width: 50%; }
+    .mo-metric:nth-child(3) { padding: 0 32px 0 0; box-shadow: none; }
+  }
+  @media (max-width: 809.98px) {
+    .mo-outcome { padding: 0 16px 72px; }
+    .mo-panel { gap: 40px; padding: 28px 24px; }
+    .mo-head { flex-direction: column; justify-content: flex-start; gap: 20px; }
+    .mo-metric, .mo-metric:first-child, .mo-metric:nth-child(3) { width: 100%; padding: 0; box-shadow: none; }
+  }
+</style>

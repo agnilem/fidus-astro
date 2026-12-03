@@ -1,0 +1,25 @@
+---
+/** Matter page "Cover" (JX3SD4k5j): full-width cover image, 640 / 440 / 260px tall. */
+interface Props {
+  src: string;
+  alt: string;
+}
+const { src, alt } = Astro.props;
+---
+<section class="mcv-cover">
+  <div class="mcv-frame">
+    <img src={src} alt={alt} width="1000" height="750" loading="eager" decoding="async" fetchpriority="high" />
+  </div>
+</section>
+<style>
+  .mcv-cover { display: flex; flex-direction: column; width: 100%; max-width: 1320px; padding: 0 20px; }
+  .mcv-frame { width: 100%; height: 640px; border-radius: 16px; overflow: clip; }
+  .mcv-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: inherit; }
+  @media (max-width: 1439.98px) {
+    .mcv-frame { height: 440px; }
+  }
+  @media (max-width: 809.98px) {
+    .mcv-cover { padding: 0 16px; }
+    .mcv-frame { height: 260px; }
+  }
+</style>

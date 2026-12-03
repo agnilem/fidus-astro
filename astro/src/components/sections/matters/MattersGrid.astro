@@ -1,0 +1,40 @@
+---
+/** Matters page "Matters list" (Lk0WDlTNg): grid of Folder cards, category-filtered, plus the empty state. */
+import MatterFolder from '../../ui/MatterFolder.astro';
+interface Item {
+  slug: string; number: string; title: string; category: string; sector: string;
+  resultValue: string; resultLabel: string; cover: string; coverAlt: string;
+}
+interface Props {
+  items: Item[];
+  prefix: string;
+  empty: string;
+}
+const { items, prefix, empty } = Astro.props;
+---
+<div class="mg-list" data-mv-panel="grid">
+  <div class="mg-grid">
+    {items.map((m, i) => (
+      <div class="mg-cell" data-mv-category={m.category}>
+        <MatterFolder {...m} prefix={prefix} variant="list" lazy={i > 2} />
+      </div>
+    ))}
+    <div class="mg-empty" data-mv-empty hidden><p class="t-body-l">{empty}</p></div>
+  </div>
+</div>
+<style>
+  .mg-list { display: flex; flex-direction: column; align-items: flex-start; width: 100%; max-width: 1320px; padding: 0 20px 120px; }
+  .mg-list[hidden] { display: none; }
+  .mg-grid { display: grid; grid-template-columns: repeat(3, minmax(50px, 1fr)); justify-content: center; gap: 16px; width: 100%; }
+  .mg-cell { display: flex; min-width: 0; }
+  .mg-cell[hidden] { display: none; }
+  .mg-empty { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 48px 24px; border-radius: 16px; background: var(--card); color: var(--brown); }
+  .mg-empty[hidden] { display: none; }
+  @media (max-width: 1439.98px) {
+    .mg-grid { grid-template-columns: repeat(2, minmax(50px, 1fr)); }
+  }
+  @media (max-width: 809.98px) {
+    .mg-list { padding: 0 16px 72px; }
+    .mg-grid { grid-template-columns: minmax(50px, 1fr); }
+  }
+</style>

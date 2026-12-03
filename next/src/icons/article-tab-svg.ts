@@ -1,0 +1,2 @@
+// GENERATED from astro/src/icons/article-tab.svg
+export default "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 178 34\" width=\"178\" height=\"34\" preserveAspectRatio=\"none\"><path d=\"M0 16C0 5.333 5.333 0 16 0H150C162 0 164 34 178 34H0Z\" fill=\"#F2F2F2\"/></svg>";

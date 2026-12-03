@@ -1,0 +1,35 @@
+---
+/**
+ * Demo-only "GET FIDUS" button: Framer "Store Card" (ref/comp/Store Card.txt),
+ * fixed 20px from the right and 66px from the bottom (main-layout.txt), 112x36,
+ * z-index 10. Brown fill, radius 99, 0 16px padding, Label text style in
+ * on-brown. Pressed = opacity 0.76 on Framer's spring (0.4s, bounce 0.2).
+ * Rendered only when PUBLIC_STORE_BADGE=true (lib/links.ts).
+ */
+import { STORE } from '../../lib/links';
+---
+{STORE.show && <a class="store" href={STORE.href} target="_blank" rel="noopener"><span class="store-label t-label">{STORE.label}</span></a>}
+<style>
+  .store {
+    position: fixed;
+    right: 20px;
+    bottom: 66px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 112px;
+    height: 36px;
+    padding: 0 16px;
+    border-radius: 99px;
+    background-color: var(--brown);
+    color: var(--on-brown);
+    cursor: pointer;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity 0.4s linear(0, 0.057, 0.187, 0.344, 0.498, 0.635, 0.748, 0.837, 0.903, 0.949, 0.979, 0.998, 1.009, 1.014, 1.015, 1.014, 1.012, 1.01, 1.008, 1.005, 1.004, 1.002, 1.001, 1.001, 1);
+  }
+  .store-label { white-space: nowrap; user-select: none; }
+  .store:active { opacity: 0.76; }
+</style>

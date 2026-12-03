@@ -1,0 +1,76 @@
+// GENERATED from astro/src/pages/insights/[slug].astro by tools/astro-to-next.mjs. Edit the Astro file, then regenerate.
+import Base from '@/layouts/Base';
+import InsightHeader from '@/components/sections/insights/InsightHeader';
+import InsightCover from '@/components/sections/insights/InsightCover';
+import InsightBody from '@/components/sections/insights/InsightBody';
+import InsightRelated from '@/components/sections/insights/InsightRelated';
+import site from '@/content/site.json';
+import { getInsights, getLawyers } from '@/lib/content';
+
+async function getStaticPaths() {
+  const insights = await getInsights();
+  const lawyers = await getLawyers();
+  // Related list: the first two non-featured insights in CMS order (limit 2, featured = false).
+  const related = insights
+    .filter((e) => !e.data.featured)
+    .slice(0, 2)
+    .map((e) => ({
+      href: `/insights/${e.data.slug}`,
+      category: e.data.category,
+      readTime: e.data.read_time,
+      title: e.data.title,
+      excerpt: e.data.excerpt,
+      cover: e.data.cover,
+      coverAlt: e.data.cover_alt,
+    }));
+  return insights.map((e) => {
+    const d = e.data;
+    const lawyer = lawyers.find((l) => l.data.slug === d.author_profile);
+    const author = lawyer && { name: lawyer.data.name, role: lawyer.data.role, photo: lawyer.data.photo, photoAlt: lawyer.data.photo_alt };
+    const sections = [1, 2, 3, 4, 5].map((n) => ({
+      id: `section-${n}`,
+      number: String(n).padStart(2, '0'),
+      title: d[`section_${n}_title` as keyof typeof d] as string,
+      text: d[`section_${n}_text` as keyof typeof d] as string,
+    }));
+    return { params: { slug: d.slug }, props: { insight: d, author, sections, related } };
+  });
+}
+
+export async function generateStaticParams() {
+  return (await getStaticPaths()).map((p) => p.params);
+}
+
+
+export default async function Slug({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug: requested } = await params;
+  const slug = requested;
+  const { insight, author, sections, related } = ((await getStaticPaths()).find((p) => p.params.slug === requested)!.props) as any;
+  const copy = site.insight;
+
+  return (
+    <>
+      <Base route={`/insights/${slug}`} title={`${insight.title} | Fidus`} description={insight.excerpt} image={insight.cover}>
+        <InsightHeader
+          back={copy.back}
+          category={insight.category}
+          readTime={insight.read_time}
+          separator={copy.readSeparator}
+          date={insight.date}
+          title={insight.title}
+          lead={insight.lead}
+        />
+        <InsightCover src={insight.cover} alt={insight.cover_alt} />
+        <InsightBody
+          author={author}
+          share={copy.share}
+          indexLabel={copy.indexLabel}
+          sections={sections}
+          quote={insight.pull_quote}
+          disclaimer={copy.disclaimer}
+        />
+        <InsightRelated heading={copy.related.heading} items={related} card={copy.related.card} more={copy.related.more} />
+      </Base>
+    </>
+  );
+}

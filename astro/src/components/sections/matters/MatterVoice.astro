@@ -1,0 +1,48 @@
+---
+/** Matter page "Client voice" (I88qEdC3r): pill, quote, initials avatar, name and role. */
+import Pill from '../../ui/Pill.astro';
+interface Props {
+  pill: string;
+  quote: string;
+  name: string;
+  role: string;
+  initials: string;
+}
+const { pill, quote, name, role, initials } = Astro.props;
+---
+<section class="mvc-voice">
+  <div class="mvc-row">
+    <div class="mvc-labelcol"><Pill label={pill} /></div>
+    <div class="mvc-body">
+      <h3 class="mvc-quote t-heading-h3">{quote}</h3>
+      <div class="mvc-attr">
+        <div class="mvc-avatar"><p class="t-label">{initials}</p></div>
+        <div class="mvc-name">
+          <p class="mvc-person t-body-m">{name}</p>
+          <p class="mvc-role t-body-s">{role}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .mvc-voice { display: flex; flex-direction: column; width: 100%; max-width: 1320px; padding: 0 20px 120px; }
+  .mvc-row { display: flex; align-items: flex-start; gap: 80px; width: 100%; }
+  .mvc-labelcol { display: flex; flex-direction: column; flex: none; width: 260px; }
+  .mvc-body { display: flex; flex-direction: column; align-items: flex-start; gap: 56px; flex: 1 0 0; min-width: 0; }
+  .mvc-quote { width: 100%; color: var(--brown); }
+  .mvc-attr { display: flex; align-items: center; gap: 16px; }
+  .mvc-avatar { display: flex; align-items: center; justify-content: center; flex: none; width: 56px; height: 56px; border-radius: 99px; background: var(--card); color: var(--brown); }
+  .mvc-name { display: flex; flex-direction: column; gap: 2px; }
+  .mvc-person { color: var(--brown); }
+  .mvc-role { color: var(--soft); }
+  @media (max-width: 1439.98px) {
+    .mvc-voice { padding: 0 20px 80px; }
+    .mvc-row { flex-direction: column; gap: 32px; }
+    .mvc-labelcol { width: 100%; }
+    .mvc-body { flex: none; width: 100%; }
+  }
+  @media (max-width: 809.98px) {
+    .mvc-voice { padding: 0 16px 72px; }
+  }
+</style>

@@ -1,0 +1,24 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+.astro/
+astro/dist/
+next/.next/
+next/out/
+next/next-env.d.ts
+next/tsconfig.tsbuildinfo
+# working files, not part of the theme
+ref/
+listings/
+zips/
+buyer-docs/
+astro/tools/
+tools/build-zips.sh
+tools/live-all.sh
+tools/cms2md.py
+tools/tokens2css.py
+tools/svg.py
+tools/sitejson.py

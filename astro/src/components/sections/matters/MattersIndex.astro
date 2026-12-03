@@ -1,0 +1,64 @@
+---
+/** Matters page "Matters index" (jLVDgxfKL): table header + Index Row per matter. Hidden until the Index view is chosen. */
+import IndexRow from '../../ui/IndexRow.astro';
+interface Item {
+  slug: string; number: string; title: string; category: string; year: string; outcome: string; cover: string; coverAlt: string;
+}
+interface Header { number: string; matter: string; practice: string; year: string; outcome: string }
+interface Props {
+  items: Item[];
+  header: Header;
+  arrow: string;
+  empty: string;
+}
+const { items, header, arrow, empty } = Astro.props;
+---
+<div class="mi-index" data-mv-panel="index" hidden>
+  <div class="mi-header">
+    <div class="mi-h mi-h-no"><p class="t-label">{header.number}</p></div>
+    <div class="mi-h mi-h-matter"><p class="t-label">{header.matter}</p></div>
+    <div class="mi-h mi-h-practice"><p class="t-label">{header.practice}</p></div>
+    <div class="mi-h mi-h-year"><p class="t-label">{header.year}</p></div>
+    <div class="mi-h mi-h-outcome"><p class="t-label">{header.outcome}</p></div>
+    <div class="mi-spacer"></div>
+  </div>
+  <div class="mi-list">
+    {items.map((m) => (
+      <a class="mi-item" href={`/matters/${m.slug}`} data-mv-category={m.category}>
+        <IndexRow number={m.number} title={m.title} practice={m.category} year={m.year} outcome={m.outcome} cover={m.cover} coverAlt={m.coverAlt} arrow={arrow} />
+        <div class="mi-divwrap"><div class="mi-divider"></div></div>
+      </a>
+    ))}
+    <div class="mi-empty" data-mv-empty hidden><p class="t-body-l">{empty}</p></div>
+  </div>
+</div>
+<style>
+  .mi-index { display: flex; flex-direction: column; align-items: flex-start; width: 100%; max-width: 1320px; padding: 0 40px 120px; }
+  .mi-index[hidden] { display: none; }
+  .mi-header { display: flex; align-items: center; width: 100%; padding: 16px 24px; }
+  .mi-h { display: flex; flex-direction: column; flex: none; color: var(--soft); }
+  .mi-h-no { width: 80px; }
+  .mi-h-matter { flex: 1 0 0; }
+  .mi-h-practice { width: 170px; }
+  .mi-h-year { width: 90px; }
+  .mi-h-outcome { width: 220px; }
+  .mi-spacer { flex: none; width: 208px; height: 1px; }
+  .mi-list { display: flex; flex-direction: column; width: 100%; }
+  .mi-item { display: flex; flex-direction: column; width: 100%; }
+  .mi-item[hidden] { display: none; }
+  .mi-divwrap { width: 100%; padding: 0 24px; }
+  .mi-divider { width: 100%; height: 1px; background: var(--line); }
+  .mi-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 48px 24px; border-radius: 16px; background: var(--card); color: var(--brown); }
+  .mi-empty[hidden] { display: none; }
+  @media (max-width: 1439.98px) {
+    .mi-header { padding: 16px; }
+    .mi-h-no { width: 56px; }
+    .mi-h-practice { width: 130px; }
+    .mi-h-year, .mi-spacer { display: none; }
+    .mi-h-outcome { width: 170px; }
+  }
+  @media (max-width: 809.98px) {
+    .mi-index { padding: 0 16px 72px; }
+    .mi-header { display: none; }
+  }
+</style>

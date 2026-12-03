@@ -1,0 +1,126 @@
+---
+/**
+ * Framer "Folder" matter card (Home "Matters grid" NPcb59GbO, Matters page "Matters grid" wn7asW0xA).
+ * One <a> per Matter CMS item. hoverEffect y -6px (0.4s, ease [0.21, 0.61, 0.35, 1]).
+ * variant "home": body padding 20/16/16; "list" (Matters page): body padding 20/16/20, min-height 566px on Desktop;
+ * "practice" (Companies/Funds "Folder"): body padding 20/16/16, no title truncation, min-height 566px on Desktop
+ * with the body filling the card (height 1fr; auto below Desktop).
+ * appear: pass the appear pose (e.g. "--ap-y:48px;--ap-dur:0.9s;--ap-delay:0s") to add data-fx="appear".
+ */
+interface Props {
+  slug: string;
+  number: string;
+  title: string;
+  category: string;
+  sector: string;
+  resultValue: string;
+  resultLabel: string;
+  cover: string;
+  coverAlt: string;
+  /** "Matter No." */
+  prefix: string;
+  variant?: 'home' | 'list' | 'practice';
+  appear?: string;
+  lazy?: boolean;
+  class?: string;
+}
+const {
+  slug,
+  number,
+  title,
+  category,
+  sector,
+  resultValue,
+  resultLabel,
+  cover,
+  coverAlt,
+  prefix,
+  variant = 'home',
+  appear,
+  lazy = true,
+  class: extra,
+} = Astro.props;
+---
+<a
+  class:list={['mf-folder', `mf-folder--${variant}`, extra]}
+  href={`/matters/${slug}`}
+  data-fx={appear ? 'appear' : undefined}
+  style={appear}
+>
+  <svg class="mf-tab" viewBox="0 0 178 34" width="178" height="34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16C0 5.333 5.333 0 16 0H150C162 0 164 34 178 34H0Z" /></svg>
+  <div class="mf-body">
+    <div class="mf-cover">
+      <img src={cover} alt={coverAlt} width="1000" height="750" loading={lazy ? 'lazy' : 'eager'} decoding="async" />
+    </div>
+    <div class="mf-content">
+      <h4 class="mf-title t-heading-h4">{title}</h4>
+      <div class="mf-tags">
+        <span class="mf-tag"><span class="t-label">{category}</span></span>
+        <span class="mf-tag"><span class="t-label">{sector}</span></span>
+      </div>
+      <div class="mf-divider"></div>
+      <div class="mf-result">
+        <h3 class="mf-value t-heading-h3">{resultValue}</h3>
+        <p class="mf-label t-body-s">{resultLabel}</p>
+      </div>
+    </div>
+  </div>
+  <div class="mf-tablabel t-body-s"><p>{prefix}</p><p>{number}</p></div>
+</a>
+<style>
+  .mf-folder {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 100%;
+    min-width: 0;
+    color: var(--brown);
+    translate: 0 0;
+    transition: translate 0.4s cubic-bezier(0.21, 0.61, 0.35, 1);
+  }
+  .mf-folder.mf-folder[data-fx~='appear'].is-in {
+    transition: opacity var(--ap-dur, 0.8s) cubic-bezier(0.23, 1, 0.32, 1) var(--ap-delay, 0s), transform var(--ap-dur, 0.8s) cubic-bezier(0.23, 1, 0.32, 1) var(--ap-delay, 0s), translate 0.4s cubic-bezier(0.21, 0.61, 0.35, 1);
+  }
+  @media (hover: hover) {
+    .mf-folder:hover { translate: 0 -6px; }
+  }
+  .mf-tab { flex-shrink: 0; width: 178px; height: 34px; fill: var(--card); }
+  .mf-body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    padding: 20px 16px 16px;
+    border-radius: 0 16px 16px 16px;
+    background: var(--card);
+  }
+  .mf-folder--list .mf-body { padding-bottom: 20px; }
+  .mf-cover { position: relative; width: 100%; height: 230px; border-radius: 10px; overflow: clip; }
+  .mf-cover img { width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: inherit; }
+  .mf-content { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; width: 100%; padding: 0 16px; }
+  .mf-title {
+    width: 100%;
+    color: var(--brown);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: clip;
+  }
+  .mf-tags { display: flex; align-items: center; gap: 8px; }
+  .mf-folder--practice .mf-title { display: block; -webkit-line-clamp: none; line-clamp: none; overflow: visible; }
+  .mf-tag { display: flex; align-items: center; justify-content: center; padding: 6px 12px; border-radius: 99px; box-shadow: inset 0 0 0 1px var(--soft); color: var(--brown); }
+  .mf-divider { width: 100%; height: 1px; background: var(--line); }
+  .mf-result { display: flex; align-items: center; gap: 12px; }
+  .mf-value { color: var(--brown); white-space: nowrap; }
+  .mf-label { color: var(--soft); white-space: nowrap; }
+  .mf-tablabel { position: absolute; left: 18px; top: 9px; display: flex; gap: 4px; color: var(--soft); white-space: nowrap; }
+  @media (min-width: 1440px) {
+    .mf-folder--list, .mf-folder--practice { min-height: 566px; }
+    .mf-folder--practice .mf-body { flex: 1 0 auto; }
+  }
+</style>

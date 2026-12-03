@@ -1,0 +1,41 @@
+---
+/** Home "Team" (ref/tree/home.txt iz2_sHTCg, #team): pill, heading and the Partner Stage (Show Names off on Tablet). */
+import Pill from '../../ui/Pill.astro';
+import PartnerStage from '../../ui/PartnerStage.astro';
+interface Props {
+  pill: string;
+  heading: string[];
+  partners: { name: string; role: string; photo: string; photoAlt: string; thumbAlt: string }[];
+  filters: { label: string; partner: number }[];
+}
+const { pill, heading, partners, filters } = Astro.props;
+---
+<section class="htm" id="team">
+  <Pill label={pill} data-fx="appear" style="--ap-y:20px;--ap-dur:0.7s" />
+  <div class="htm-heading" data-fx="appear" style="--ap-y:32px;--ap-dur:0.9s;--ap-delay:0.08s">
+    <h2 class="htm-h2 t-heading-h2">{heading[0]}</h2>
+    <h2 class="htm-h2 htm-soft t-heading-h2">{heading[1]}</h2>
+  </div>
+  <PartnerStage partners={partners} filters={filters} showNames={[true, false, true]} />
+</section>
+<style>
+  .htm {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    width: 100%;
+    max-width: 1320px;
+    padding: 120px 40px;
+  }
+  .htm-heading { display: flex; flex-direction: column; align-items: center; width: 100%; }
+  .htm-h2 { text-align: center; color: var(--brown); }
+  .htm-soft { color: var(--soft); }
+  @media (max-width: 1439.98px) {
+    .htm { padding: 96px 40px; }
+  }
+  @media (max-width: 809.98px) {
+    .htm { padding: 72px 16px; }
+  }
+</style>

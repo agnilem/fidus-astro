@@ -1,0 +1,49 @@
+---
+/** Matter page "Next matter" (mnyXjzc82): the following matter (wrapping) with its outcome text and cover. */
+import Button from '../../ui/Button.astro';
+interface Props {
+  prefix: string;
+  number: string;
+  title: string;
+  text: string;
+  href: string;
+  button: string;
+  cover: string;
+  coverAlt: string;
+}
+const { prefix, number, title, text, href, button, cover, coverAlt } = Astro.props;
+---
+<section class="mnx-next">
+  <div class="mnx-panel">
+    <div class="mnx-copy">
+      <div class="mnx-pill t-label"><p>{prefix}</p><p>{number}</p></div>
+      <h2 class="mnx-title t-heading-h2">{title}</h2>
+      <p class="mnx-text t-body-l">{text}</p>
+      <div class="mnx-buttons"><Button label={button} href={href} /></div>
+    </div>
+    <div class="mnx-image"><img src={cover} alt={coverAlt} width="1000" height="750" loading="lazy" decoding="async" /></div>
+  </div>
+</section>
+<style>
+  .mnx-next { display: flex; flex-direction: column; width: 100%; max-width: 1320px; padding: 0 20px 120px; }
+  .mnx-panel { display: flex; align-items: center; gap: 48px; width: 100%; padding: 24px 24px 24px 48px; border-radius: 16px; background: var(--card); }
+  .mnx-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; flex: 1 0 0; min-width: 0; }
+  .mnx-pill { display: flex; gap: 4px; padding: 6px 12px; border-radius: 99px; box-shadow: inset 0 0 0 1px var(--soft); color: var(--brown); white-space: nowrap; }
+  .mnx-title { width: 100%; color: var(--brown); }
+  .mnx-text { width: 100%; max-width: 500px; color: var(--soft); }
+  .mnx-buttons { display: flex; align-items: center; gap: 12px; }
+  .mnx-image { flex: none; width: 560px; height: 440px; border-radius: 12px; overflow: clip; }
+  .mnx-image img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+  @media (max-width: 1439.98px) {
+    .mnx-next { padding: 0 20px 80px; }
+    .mnx-panel { flex-direction: column; gap: 32px; padding: 40px 32px 32px; }
+    .mnx-copy { flex: none; width: 100%; }
+    .mnx-image { width: 100%; height: 360px; }
+  }
+  @media (max-width: 809.98px) {
+    .mnx-next { padding: 0 16px 72px; }
+    .mnx-panel { padding: 28px 20px 20px; }
+    .mnx-buttons { flex-direction: column; flex-wrap: wrap; align-items: flex-start; width: 100%; }
+    .mnx-image { height: 240px; }
+  }
+</style>

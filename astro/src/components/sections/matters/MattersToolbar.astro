@@ -1,0 +1,86 @@
+---
+/**
+ * Matters page "Toolbar" (xJU_xmd47): practice filters (page variable "Category") and the
+ * Grid / Index view toggle (variables "Grid view" / "Index view"). Behaviour: scripts/fx/matters-view.js.
+ */
+interface Filter { label: string; value: string }
+interface Props {
+  filters: Filter[];
+  viewGrid: string;
+  viewIndex: string;
+}
+const { filters, viewGrid, viewIndex } = Astro.props;
+---
+<div class="mt-toolbar" data-fx="matters-view">
+  <div class="mt-hairline"></div>
+  <div class="mt-bar">
+    <div class="mt-filters" role="group">
+      {filters.map((f, i) => (
+        <button type="button" class:list={['mt-chip', i === 0 && 'is-active']} data-mv-filter={f.value} aria-pressed={i === 0 ? 'true' : 'false'}>
+          <span class="mt-text t-body-s">{f.label}</span>
+          <span class="mt-active" aria-hidden="true"><span class="t-body-s">{f.label}</span></span>
+        </button>
+      ))}
+    </div>
+    <div class="mt-right">
+      <div class="mt-toggle" role="group">
+        <button type="button" class="mt-view is-active" data-mv-view="grid" aria-pressed="true">
+          <span class="mt-text t-body-s">{viewGrid}</span>
+          <span class="mt-active" aria-hidden="true"><span class="t-body-s">{viewGrid}</span></span>
+        </button>
+        <button type="button" class="mt-view" data-mv-view="index" aria-pressed="false">
+          <span class="mt-text t-body-s">{viewIndex}</span>
+          <span class="mt-active" aria-hidden="true"><span class="t-body-s">{viewIndex}</span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  .mt-toolbar { display: flex; flex-direction: column; align-items: flex-start; width: 100%; max-width: 1320px; padding: 0 20px; }
+  .mt-hairline { width: 100%; height: 1px; background: var(--line); flex: none; }
+  .mt-bar { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 40px 0; }
+  .mt-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; flex: 1 0 0; min-width: 0; }
+  .mt-chip, .mt-view {
+    position: relative;
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    border: 0;
+    background: none;
+    border-radius: 99px;
+    overflow: clip;
+    cursor: pointer;
+    color: var(--brown);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .mt-chip { padding: 9px 16px; box-shadow: inset 0 0 0 1px var(--line); }
+  .mt-view { padding: 8px 18px; }
+  .mt-text { white-space: nowrap; }
+  .mt-active {
+    position: absolute;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 99px;
+    background: var(--brown);
+    color: var(--on-brown);
+    white-space: nowrap;
+  }
+  .mt-chip.is-active .mt-active, .mt-view.is-active .mt-active { display: flex; }
+  .mt-right { display: flex; flex: none; align-items: center; gap: 24px; }
+  .mt-toggle { display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 99px; background: var(--card); }
+  /* Framer drops the stack gap (32px tablet, 24px phone) under space-between distribution. */
+  @media (max-width: 1439.98px) {
+    .mt-bar { padding: 24px 0 28px; overflow: auto hidden; scrollbar-width: none; }
+    .mt-bar::-webkit-scrollbar { display: none; }
+    .mt-filters { flex: none; flex-wrap: nowrap; }
+  }
+  @media (max-width: 809.98px) {
+    .mt-toolbar { padding: 0 16px; }
+    .mt-bar { padding: 20px 0 24px; }
+  }
+</style>

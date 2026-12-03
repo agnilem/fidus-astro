@@ -1,0 +1,58 @@
+// GENERATED from astro/src/pages/insights.astro by tools/astro-to-next.mjs. Edit the Astro file, then regenerate.
+import Base from '@/layouts/Base';
+import InsightsHero from '@/components/sections/insights/InsightsHero';
+import InsightsToolbar from '@/components/sections/insights/InsightsToolbar';
+import InsightsFeatured from '@/components/sections/insights/InsightsFeatured';
+import InsightsGrid from '@/components/sections/insights/InsightsGrid';
+import site from '@/content/site.json';
+import { getInsights } from '@/lib/content';
+
+export default async function Insights() {
+  const copy = site.insights;
+  const insights = await getInsights();
+  const featured = insights.find((e) => e.data.featured);
+  const items = insights
+    .filter((e) => !e.data.featured)
+    .map((e) => ({
+      href: `/insights/${e.data.slug}`,
+      category: e.data.category,
+      readTime: e.data.read_time,
+      title: e.data.title,
+      excerpt: e.data.excerpt,
+      cover: e.data.cover,
+      coverAlt: e.data.cover_alt,
+    }));
+
+  return (
+    <>
+      <Base route="/insights" title={copy.seo.title} description={copy.seo.description}>
+        <InsightsHero title={copy.hero.title} facts={copy.hero.facts} intro={copy.hero.intro} />
+        <InsightsToolbar filters={copy.filters} target="#insights-grid" />
+        {featured && (
+          <InsightsFeatured
+            href={`/insights/${featured.data.slug}`}
+            title={featured.data.title}
+            excerpt={featured.data.excerpt}
+            category={featured.data.category}
+            readTime={featured.data.read_time}
+            author={featured.data.author}
+            date={featured.data.date}
+            cover={featured.data.cover}
+            coverAlt={featured.data.cover_alt}
+            avatar={copy.featured.avatar}
+            readLabel={copy.featured.readLabel}
+          />
+        )}
+        <InsightsGrid
+          id="insights-grid"
+          items={items}
+          pageSize={6}
+          card={copy.card}
+          newsletter={copy.newsletter}
+          loadMore={copy.loadMore}
+          empty={copy.empty}
+        />
+      </Base>
+    </>
+  );
+}

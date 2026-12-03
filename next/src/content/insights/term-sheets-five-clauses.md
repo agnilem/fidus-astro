@@ -1,0 +1,26 @@
+---
+order: 2
+title: "Term sheets: the five clauses founders skip"
+slug: "term-sheets-five-clauses"
+category: "Venture"
+read_time: "6 min"
+excerpt: "The valuation gets the attention; the liquidation preference does the damage."
+cover: "/assets/4TFfkZcE72PeJSVxznp24WqomBY.webp"
+cover_alt: "Close-up of swirling warm brown wood grain"
+author: ""
+date: "2 September 2025"
+featured: false
+lead: "The valuation gets the attention; the liquidation preference does the damage. Five clauses to read twice before you sign."
+author_profile: "priya-raman"
+section_1_title: "Liquidation preference"
+section_1_text: "A preference decides who is paid first at exit and how much. A simple one-times, non-participating preference is market. Anything stacked or participating changes what the founders actually take home."
+section_2_title: "Anti-dilution protection"
+section_2_text: "Weighted-average protection is common and fair. Full ratchets are not. Ask what happens to your share if the next round is priced lower, and model it before you agree."
+section_3_title: "Founder vesting"
+section_3_text: "Vesting is normal, but the terms matter: how long, what counts as leaving, and whether a sale accelerates it. Credit for time already worked is worth asking for."
+section_4_title: "Board control"
+section_4_text: "Board seats matter more than percentages. Read who can appoint, who can remove, and which decisions need an investor’s consent before the company may act."
+section_5_title: "Exclusivity and no-shop"
+section_5_text: "A no-shop clause stops you talking to other investors while the term sheet is open. Keep it short and make sure it falls away if the investor changes the terms."
+pull_quote: "The valuation gets the attention; the small print gets the outcome."
+---

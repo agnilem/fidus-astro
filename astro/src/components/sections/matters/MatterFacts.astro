@@ -1,0 +1,35 @@
+---
+/** Matter page "Facts" (Jry9n5Wz2): Client, Sector, Value, Duration, Team between two hairlines. */
+interface Fact { label: string; value: string }
+interface Props {
+  facts: Fact[];
+}
+const { facts } = Astro.props;
+---
+<section class="mfc-facts">
+  <div class="mfc-row">
+    {facts.map((f) => (
+      <div class="mfc-item">
+        <p class="mfc-label t-label">{f.label}</p>
+        <h5 class="mfc-value t-heading-h5">{f.value}</h5>
+      </div>
+    ))}
+  </div>
+</section>
+<style>
+  .mfc-facts { display: flex; flex-direction: column; width: 100%; max-width: 1320px; padding: 40px 20px 0; }
+  .mfc-row { position: relative; display: flex; align-items: flex-start; gap: 24px; width: 100%; padding: 28px 0; }
+  /* Framer border (top + bottom, 1px line) drawn as an overlay. */
+  .mfc-row::after { content: ''; position: absolute; inset: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); pointer-events: none; }
+  .mfc-item { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; flex: 1 0 0; min-width: 0; }
+  .mfc-label { color: var(--soft); }
+  .mfc-value { width: 100%; color: var(--brown); }
+  @media (max-width: 1439.98px) {
+    .mfc-row { flex-wrap: wrap; gap: 28px 24px; }
+    .mfc-item { flex: none; width: 28%; }
+  }
+  @media (max-width: 809.98px) {
+    .mfc-facts { padding: 32px 16px 0; }
+    .mfc-item { width: 45%; }
+  }
+</style>

@@ -1,0 +1,67 @@
+---
+/** Matter page "Timeline" (VTdchuksV): "Matter timeline folder" with four dated steps. */
+interface Step { day: string; title: string; text: string }
+interface Props {
+  title: string;
+  prefix: string;
+  number: string;
+  steps: Step[];
+}
+const { title, prefix, number, steps } = Astro.props;
+---
+<section class="mtl-timeline">
+  <div class="mtl-folder">
+    <svg class="mtl-tab" viewBox="0 0 178 34" width="178" height="34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16C0 5.333 5.333 0 16 0H150C162 0 164 34 178 34H0Z" /></svg>
+    <div class="mtl-body">
+      <div class="mtl-titlewrap"><h3 class="mtl-title t-heading-h3">{title}</h3></div>
+      <div class="mtl-steps">
+        {steps.map((s, i) => (
+          <div class="mtl-step">
+            <h3 class="mtl-day t-heading-h3">{s.day}</h3>
+            <div class="mtl-track">
+              <span class:list={['mtl-dot', i === steps.length - 1 && 'mtl-dot--last']}></span>
+              <span class="mtl-line"></span>
+            </div>
+            <div class="mtl-copy">
+              <p class="mtl-steptitle t-body-l">{s.title}</p>
+              <p class="mtl-text t-body-s">{s.text}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+    <div class="mtl-tablabel t-body-s"><p>{prefix}</p><p>{number}</p></div>
+  </div>
+</section>
+<style>
+  .mtl-timeline { display: flex; flex-direction: column; width: 100%; max-width: 1320px; padding: 0 20px 120px; }
+  .mtl-folder { position: relative; display: flex; flex-direction: column; align-items: flex-start; width: 100%; }
+  .mtl-tab { flex: none; width: 178px; height: 34px; fill: var(--card); }
+  .mtl-body { display: flex; flex-direction: column; align-items: flex-start; gap: 72px; width: 100%; padding: 56px 40px; border-radius: 0 16px 16px 16px; background: var(--card); }
+  .mtl-titlewrap { display: flex; gap: 12px; }
+  .mtl-title { color: var(--brown); white-space: nowrap; }
+  .mtl-steps { display: flex; align-items: flex-start; width: 100%; }
+  .mtl-step { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; flex: 1 0 0; min-width: 0; padding: 0 32px 0 0; }
+  .mtl-day { color: var(--brown); white-space: nowrap; }
+  .mtl-track { display: flex; align-items: center; width: 100%; }
+  .mtl-dot { flex: none; width: 12px; height: 12px; border-radius: 99px; background: var(--skin); }
+  .mtl-dot--last { width: 16px; height: 16px; background: var(--brown); }
+  .mtl-line { flex: 1 0 0; height: 1px; background: var(--line); }
+  .mtl-copy { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+  .mtl-steptitle { color: var(--brown); }
+  .mtl-text { color: var(--soft); }
+  .mtl-tablabel { position: absolute; left: 18px; top: 9px; display: flex; gap: 4px; color: var(--soft); white-space: nowrap; }
+  @media (max-width: 1439.98px) {
+    .mtl-timeline { padding: 0 20px 80px; }
+    .mtl-body { gap: 48px; padding: 48px 32px; }
+    .mtl-steps { flex-wrap: wrap; gap: 40px 0; }
+    .mtl-step { flex: none; width: 50%; }
+  }
+  @media (max-width: 809.98px) {
+    .mtl-timeline { padding: 0 16px 72px; }
+    .mtl-body { padding: 40px 24px; }
+    .mtl-titlewrap { width: 100%; }
+    .mtl-title { flex: 1 0 0; white-space: normal; }
+    .mtl-step { width: 100%; }
+  }
+</style>

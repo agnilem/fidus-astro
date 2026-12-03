@@ -1,0 +1,26 @@
+---
+order: 3
+title: "When to settle: a decision tree"
+slug: "when-to-settle"
+category: "Disputes"
+read_time: "7 min"
+excerpt: "A settlement is a price, not a defeat. How to know when the price is right."
+cover: "/assets/oqazG3QyJnIk1R35tuWoemSBs.webp"
+cover_alt: "Smooth brown leather rolling like a soft dune"
+author: ""
+date: "12 August 2025"
+featured: false
+lead: "A settlement is a price, not a defeat. How to know when the price is right."
+author_profile: "daniel-okafor"
+section_1_title: "Start with the price of winning"
+section_1_text: "Winning has a cost: fees, management time and the risk that a judge sees it differently. Put a number on each before you decide that a fight is the cheaper route."
+section_2_title: "Count the cost of time"
+section_2_text: "A dispute that runs for two years ties up people and cash that the business needs elsewhere. Ask what a clean end is worth, even when the claim is strong."
+section_3_title: "Test the other side’s position"
+section_3_text: "Look at the other side’s evidence as they will present it. The weakest point in your case is usually the one they are already working on."
+section_4_title: "Choose the moment"
+section_4_text: "Settlements are easiest after the documents are exchanged and before the experts are paid. That window is shorter than most clients expect."
+section_5_title: "Write it down"
+section_5_text: "Agree the terms in plain words: payment, timing, confidentiality and what each side gives up. A short, clear settlement is the one that stays settled."
+pull_quote: "A settlement is a price. Decide what you are willing to pay before you are asked."
+---

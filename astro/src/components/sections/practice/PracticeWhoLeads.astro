@@ -1,0 +1,81 @@
+---
+/**
+ * Companies / Funds "Who leads" section (Framer rnx258gC8): label column and two partner cards.
+ * labelGap: label column gap on Desktop and Phone (Companies 20px, Funds 24px); Tablet is 24px on both.
+ * portrait / portraitPhone: portrait heights (Companies 369/340, Funds 300/280).
+ * Appear: Pill y20 0.7s; H3 y32 0.9s +0.08s; cards y48 0.9s, delay 0 / 0.08s.
+ */
+import Pill from '../../ui/Pill.astro';
+interface Partner { name: string; role: string; bio: string; image: string; alt: string }
+interface Props {
+  pill: string;
+  title: string;
+  partners: Partner[];
+  labelGap?: string;
+  portrait?: string;
+  portraitPhone?: string;
+}
+const { pill, title, partners, labelGap = '20px', portrait = '369px', portraitPhone = '340px' } = Astro.props;
+---
+<section class="pwl-section" style={`--pwl-gap:${labelGap};--pwl-portrait:${portrait};--pwl-portrait-phone:${portraitPhone}`}>
+  <div class="pwl-label">
+    <Pill label={pill} border="skin" data-fx="appear" style="--ap-y:20px;--ap-dur:0.7s;--ap-delay:0s" />
+    <h3 class="pwl-heading t-heading-h3" data-fx="appear" style="--ap-y:32px;--ap-dur:0.9s;--ap-delay:0.08s">{title}</h3>
+  </div>
+  <div class="pwl-partners">
+    {partners.map((p, i) => (
+      <div class="pwl-card" data-fx="appear" style={`--ap-y:48px;--ap-dur:0.9s;--ap-delay:${(i * 0.08).toFixed(2)}s`}>
+        <div class="pwl-portrait">
+          <img class="pwl-img" src={p.image} alt={p.alt} width="800" height="800" loading="lazy" decoding="async" />
+        </div>
+        <div class="pwl-info">
+          <h4 class="pwl-name t-heading-h4">{p.name}</h4>
+          <p class="pwl-role t-body-s">{p.role}</p>
+          <p class="pwl-bio t-body-s">{p.bio}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+<style>
+  .pwl-section {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+    width: 100%;
+    max-width: 1320px;
+    padding: 0 20px 120px;
+  }
+  .pwl-label { display: flex; flex-direction: column; align-items: flex-start; gap: var(--pwl-gap); width: 420px; flex: none; }
+  .pwl-heading { width: 100%; color: var(--brown); }
+  .pwl-partners { display: grid; grid-template-columns: repeat(2, minmax(50px, 1fr)); gap: 16px; flex: 1 0 0; min-width: 0; }
+  .pwl-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    min-width: 0;
+    padding: 16px 16px 24px;
+    border-radius: 16px;
+    background: var(--card);
+  }
+  .pwl-portrait { position: relative; width: 100%; height: var(--pwl-portrait); flex: none; border-radius: 10px; overflow: clip; }
+  .pwl-img { width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: inherit; }
+  .pwl-info { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; width: 100%; padding: 0 8px; }
+  .pwl-name { width: 100%; color: var(--brown); }
+  .pwl-role { width: 100%; color: var(--soft); }
+  .pwl-bio { width: 100%; color: var(--brown); }
+  @media (max-width: 1439.98px) {
+    .pwl-section { flex-direction: column; gap: 48px; padding: 0 20px 96px; }
+    .pwl-label { width: 100%; gap: 24px; }
+    .pwl-partners { flex: none; width: 100%; }
+  }
+  @media (max-width: 809.98px) {
+    .pwl-section { gap: 40px; padding: 0 20px 72px; }
+    .pwl-label { gap: var(--pwl-gap); }
+    .pwl-partners { display: flex; flex-direction: column; align-items: flex-start; }
+    .pwl-card { width: 100%; }
+    .pwl-portrait { height: var(--pwl-portrait-phone); }
+  }
+</style>

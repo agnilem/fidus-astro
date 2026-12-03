@@ -1,0 +1,61 @@
+---
+/**
+ * Companies / Funds "Related matters" section (Framer nQO_zH8Ez): heading + "All matters" outline button,
+ * then up to three Matter folders (3 columns on Desktop, stacked below).
+ * Folder: MatterFolder variant "practice" (min-height 566px on Desktop, body fills it), appear y48 0.9s, hover y -6px.
+ */
+import Button from '../../ui/Button.astro';
+import MatterFolder from '../../ui/MatterFolder.astro';
+interface Matter {
+  slug: string;
+  number: string;
+  title: string;
+  category: string;
+  sector: string;
+  resultValue: string;
+  resultLabel: string;
+  cover: string;
+  coverAlt: string;
+}
+interface Props {
+  title: string;
+  button: { label: string; href: string };
+  prefix: string;
+  matters: Matter[];
+}
+const { title, button, prefix, matters } = Astro.props;
+---
+<section class="prm-section">
+  <div class="prm-head">
+    <h3 class="prm-heading t-heading-h3" data-fx="appear" style="--ap-y:32px;--ap-dur:0.9s;--ap-delay:0.08s">{title}</h3>
+    <Button label={button.label} href={button.href} variant="outline" />
+  </div>
+  <div class="prm-grid">
+    {matters.map((m) => (
+      <MatterFolder {...m} prefix={prefix} variant="practice" appear="--ap-y:48px;--ap-dur:0.9s;--ap-delay:0s" />
+    ))}
+  </div>
+</section>
+<style>
+  .prm-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    width: 100%;
+    max-width: 1320px;
+    padding: 0 20px 120px;
+  }
+  .prm-head { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+  .prm-heading { color: var(--brown); }
+  .prm-grid { display: grid; grid-template-columns: repeat(3, minmax(50px, 1fr)); gap: 16px; width: 100%; }
+  @media (max-width: 1439.98px) {
+    .prm-section { padding: 0 20px 96px; }
+    .prm-grid { display: flex; flex-direction: column; align-items: flex-start; }
+  }
+  @media (max-width: 809.98px) {
+    .prm-section { gap: 32px; padding: 0 20px 72px; }
+    .prm-head { flex-direction: column; align-items: flex-start; gap: 24px; }
+  }
+</style>
